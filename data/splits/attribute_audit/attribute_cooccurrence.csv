@@ -1,0 +1,1125 @@
+split,attribute_1,value_1,attribute_2,value_2,count,denominator
+train,cell_size,big,cell_shape,irregular,1003,6158
+train,cell_size,big,cell_shape,round,2282,6158
+train,cell_size,small,cell_shape,irregular,389,6158
+train,cell_size,small,cell_shape,round,2484,6158
+train,cell_size,big,nucleus_shape,irregular,264,6158
+train,cell_size,big,nucleus_shape,segmented-bilobed,1181,6158
+train,cell_size,big,nucleus_shape,segmented-multilobed,403,6158
+train,cell_size,big,nucleus_shape,unsegmented-band,855,6158
+train,cell_size,big,nucleus_shape,unsegmented-indented,525,6158
+train,cell_size,big,nucleus_shape,unsegmented-round,57,6158
+train,cell_size,small,nucleus_shape,irregular,259,6158
+train,cell_size,small,nucleus_shape,segmented-bilobed,714,6158
+train,cell_size,small,nucleus_shape,segmented-multilobed,321,6158
+train,cell_size,small,nucleus_shape,unsegmented-band,730,6158
+train,cell_size,small,nucleus_shape,unsegmented-indented,244,6158
+train,cell_size,small,nucleus_shape,unsegmented-round,605,6158
+train,cell_size,big,nuclear_cytoplasmic_ratio,high,26,6158
+train,cell_size,big,nuclear_cytoplasmic_ratio,low,3259,6158
+train,cell_size,small,nuclear_cytoplasmic_ratio,high,719,6158
+train,cell_size,small,nuclear_cytoplasmic_ratio,low,2154,6158
+train,cell_size,big,chromatin_density,densely,2813,6158
+train,cell_size,big,chromatin_density,loosely,472,6158
+train,cell_size,small,chromatin_density,densely,2807,6158
+train,cell_size,small,chromatin_density,loosely,66,6158
+train,cell_size,big,cytoplasm_vacuole,no,2853,6158
+train,cell_size,big,cytoplasm_vacuole,yes,432,6158
+train,cell_size,small,cytoplasm_vacuole,no,2842,6158
+train,cell_size,small,cytoplasm_vacuole,yes,31,6158
+train,cell_size,big,cytoplasm_texture,clear,2656,6158
+train,cell_size,big,cytoplasm_texture,frosted,629,6158
+train,cell_size,small,cytoplasm_texture,clear,2304,6158
+train,cell_size,small,cytoplasm_texture,frosted,569,6158
+train,cell_size,big,cytoplasm_colour,blue,314,6158
+train,cell_size,big,cytoplasm_colour,light blue,2629,6158
+train,cell_size,big,cytoplasm_colour,purple blue,342,6158
+train,cell_size,small,cytoplasm_colour,blue,518,6158
+train,cell_size,small,cytoplasm_colour,light blue,2053,6158
+train,cell_size,small,cytoplasm_colour,purple blue,302,6158
+train,cell_size,big,granule_type,coarse,190,6158
+train,cell_size,big,granule_type,nil,723,6158
+train,cell_size,big,granule_type,round,1188,6158
+train,cell_size,big,granule_type,small,1184,6158
+train,cell_size,small,granule_type,coarse,548,6158
+train,cell_size,small,granule_type,nil,840,6158
+train,cell_size,small,granule_type,round,682,6158
+train,cell_size,small,granule_type,small,803,6158
+train,cell_size,big,granule_colour,nil,723,6158
+train,cell_size,big,granule_colour,pink,1157,6158
+train,cell_size,big,granule_colour,purple,217,6158
+train,cell_size,big,granule_colour,red,1188,6158
+train,cell_size,small,granule_colour,nil,840,6158
+train,cell_size,small,granule_colour,pink,779,6158
+train,cell_size,small,granule_colour,purple,571,6158
+train,cell_size,small,granule_colour,red,683,6158
+train,cell_size,big,granularity,no,723,6158
+train,cell_size,big,granularity,yes,2562,6158
+train,cell_size,small,granularity,no,839,6158
+train,cell_size,small,granularity,yes,2034,6158
+train,cell_shape,irregular,nucleus_shape,irregular,228,6158
+train,cell_shape,irregular,nucleus_shape,segmented-bilobed,232,6158
+train,cell_shape,irregular,nucleus_shape,segmented-multilobed,118,6158
+train,cell_shape,irregular,nucleus_shape,unsegmented-band,282,6158
+train,cell_shape,irregular,nucleus_shape,unsegmented-indented,320,6158
+train,cell_shape,irregular,nucleus_shape,unsegmented-round,212,6158
+train,cell_shape,round,nucleus_shape,irregular,295,6158
+train,cell_shape,round,nucleus_shape,segmented-bilobed,1663,6158
+train,cell_shape,round,nucleus_shape,segmented-multilobed,606,6158
+train,cell_shape,round,nucleus_shape,unsegmented-band,1303,6158
+train,cell_shape,round,nucleus_shape,unsegmented-indented,449,6158
+train,cell_shape,round,nucleus_shape,unsegmented-round,450,6158
+train,cell_shape,irregular,nuclear_cytoplasmic_ratio,high,240,6158
+train,cell_shape,irregular,nuclear_cytoplasmic_ratio,low,1152,6158
+train,cell_shape,round,nuclear_cytoplasmic_ratio,high,505,6158
+train,cell_shape,round,nuclear_cytoplasmic_ratio,low,4261,6158
+train,cell_shape,irregular,chromatin_density,densely,1063,6158
+train,cell_shape,irregular,chromatin_density,loosely,329,6158
+train,cell_shape,round,chromatin_density,densely,4557,6158
+train,cell_shape,round,chromatin_density,loosely,209,6158
+train,cell_shape,irregular,cytoplasm_vacuole,no,1015,6158
+train,cell_shape,irregular,cytoplasm_vacuole,yes,377,6158
+train,cell_shape,round,cytoplasm_vacuole,no,4680,6158
+train,cell_shape,round,cytoplasm_vacuole,yes,86,6158
+train,cell_shape,irregular,cytoplasm_texture,clear,834,6158
+train,cell_shape,irregular,cytoplasm_texture,frosted,558,6158
+train,cell_shape,round,cytoplasm_texture,clear,4126,6158
+train,cell_shape,round,cytoplasm_texture,frosted,640,6158
+train,cell_shape,irregular,cytoplasm_colour,blue,362,6158
+train,cell_shape,irregular,cytoplasm_colour,light blue,750,6158
+train,cell_shape,irregular,cytoplasm_colour,purple blue,280,6158
+train,cell_shape,round,cytoplasm_colour,blue,470,6158
+train,cell_shape,round,cytoplasm_colour,light blue,3932,6158
+train,cell_shape,round,cytoplasm_colour,purple blue,364,6158
+train,cell_shape,irregular,granule_type,coarse,81,6158
+train,cell_shape,irregular,granule_type,nil,705,6158
+train,cell_shape,irregular,granule_type,round,148,6158
+train,cell_shape,irregular,granule_type,small,458,6158
+train,cell_shape,round,granule_type,coarse,657,6158
+train,cell_shape,round,granule_type,nil,858,6158
+train,cell_shape,round,granule_type,round,1722,6158
+train,cell_shape,round,granule_type,small,1529,6158
+train,cell_shape,irregular,granule_colour,nil,705,6158
+train,cell_shape,irregular,granule_colour,pink,448,6158
+train,cell_shape,irregular,granule_colour,purple,91,6158
+train,cell_shape,irregular,granule_colour,red,148,6158
+train,cell_shape,round,granule_colour,nil,858,6158
+train,cell_shape,round,granule_colour,pink,1488,6158
+train,cell_shape,round,granule_colour,purple,697,6158
+train,cell_shape,round,granule_colour,red,1723,6158
+train,cell_shape,irregular,granularity,no,705,6158
+train,cell_shape,irregular,granularity,yes,687,6158
+train,cell_shape,round,granularity,no,857,6158
+train,cell_shape,round,granularity,yes,3909,6158
+train,nucleus_shape,irregular,nuclear_cytoplasmic_ratio,high,26,6158
+train,nucleus_shape,irregular,nuclear_cytoplasmic_ratio,low,497,6158
+train,nucleus_shape,segmented-bilobed,nuclear_cytoplasmic_ratio,low,1895,6158
+train,nucleus_shape,segmented-multilobed,nuclear_cytoplasmic_ratio,low,724,6158
+train,nucleus_shape,unsegmented-band,nuclear_cytoplasmic_ratio,low,1585,6158
+train,nucleus_shape,unsegmented-indented,nuclear_cytoplasmic_ratio,high,177,6158
+train,nucleus_shape,unsegmented-indented,nuclear_cytoplasmic_ratio,low,592,6158
+train,nucleus_shape,unsegmented-round,nuclear_cytoplasmic_ratio,high,542,6158
+train,nucleus_shape,unsegmented-round,nuclear_cytoplasmic_ratio,low,120,6158
+train,nucleus_shape,irregular,chromatin_density,densely,401,6158
+train,nucleus_shape,irregular,chromatin_density,loosely,122,6158
+train,nucleus_shape,segmented-bilobed,chromatin_density,densely,1887,6158
+train,nucleus_shape,segmented-bilobed,chromatin_density,loosely,8,6158
+train,nucleus_shape,segmented-multilobed,chromatin_density,densely,722,6158
+train,nucleus_shape,segmented-multilobed,chromatin_density,loosely,2,6158
+train,nucleus_shape,unsegmented-band,chromatin_density,densely,1563,6158
+train,nucleus_shape,unsegmented-band,chromatin_density,loosely,22,6158
+train,nucleus_shape,unsegmented-indented,chromatin_density,densely,418,6158
+train,nucleus_shape,unsegmented-indented,chromatin_density,loosely,351,6158
+train,nucleus_shape,unsegmented-round,chromatin_density,densely,629,6158
+train,nucleus_shape,unsegmented-round,chromatin_density,loosely,33,6158
+train,nucleus_shape,irregular,cytoplasm_vacuole,no,379,6158
+train,nucleus_shape,irregular,cytoplasm_vacuole,yes,144,6158
+train,nucleus_shape,segmented-bilobed,cytoplasm_vacuole,no,1877,6158
+train,nucleus_shape,segmented-bilobed,cytoplasm_vacuole,yes,18,6158
+train,nucleus_shape,segmented-multilobed,cytoplasm_vacuole,no,718,6158
+train,nucleus_shape,segmented-multilobed,cytoplasm_vacuole,yes,6,6158
+train,nucleus_shape,unsegmented-band,cytoplasm_vacuole,no,1536,6158
+train,nucleus_shape,unsegmented-band,cytoplasm_vacuole,yes,49,6158
+train,nucleus_shape,unsegmented-indented,cytoplasm_vacuole,no,544,6158
+train,nucleus_shape,unsegmented-indented,cytoplasm_vacuole,yes,225,6158
+train,nucleus_shape,unsegmented-round,cytoplasm_vacuole,no,641,6158
+train,nucleus_shape,unsegmented-round,cytoplasm_vacuole,yes,21,6158
+train,nucleus_shape,irregular,cytoplasm_texture,clear,360,6158
+train,nucleus_shape,irregular,cytoplasm_texture,frosted,163,6158
+train,nucleus_shape,segmented-bilobed,cytoplasm_texture,clear,1894,6158
+train,nucleus_shape,segmented-bilobed,cytoplasm_texture,frosted,1,6158
+train,nucleus_shape,segmented-multilobed,cytoplasm_texture,clear,724,6158
+train,nucleus_shape,unsegmented-band,cytoplasm_texture,clear,1585,6158
+train,nucleus_shape,unsegmented-indented,cytoplasm_texture,clear,124,6158
+train,nucleus_shape,unsegmented-indented,cytoplasm_texture,frosted,645,6158
+train,nucleus_shape,unsegmented-round,cytoplasm_texture,clear,273,6158
+train,nucleus_shape,unsegmented-round,cytoplasm_texture,frosted,389,6158
+train,nucleus_shape,irregular,cytoplasm_colour,blue,89,6158
+train,nucleus_shape,irregular,cytoplasm_colour,light blue,355,6158
+train,nucleus_shape,irregular,cytoplasm_colour,purple blue,79,6158
+train,nucleus_shape,segmented-bilobed,cytoplasm_colour,blue,2,6158
+train,nucleus_shape,segmented-bilobed,cytoplasm_colour,light blue,1891,6158
+train,nucleus_shape,segmented-bilobed,cytoplasm_colour,purple blue,2,6158
+train,nucleus_shape,segmented-multilobed,cytoplasm_colour,light blue,723,6158
+train,nucleus_shape,segmented-multilobed,cytoplasm_colour,purple blue,1,6158
+train,nucleus_shape,unsegmented-band,cytoplasm_colour,light blue,1585,6158
+train,nucleus_shape,unsegmented-indented,cytoplasm_colour,blue,354,6158
+train,nucleus_shape,unsegmented-indented,cytoplasm_colour,light blue,70,6158
+train,nucleus_shape,unsegmented-indented,cytoplasm_colour,purple blue,345,6158
+train,nucleus_shape,unsegmented-round,cytoplasm_colour,blue,387,6158
+train,nucleus_shape,unsegmented-round,cytoplasm_colour,light blue,58,6158
+train,nucleus_shape,unsegmented-round,cytoplasm_colour,purple blue,217,6158
+train,nucleus_shape,irregular,granule_type,coarse,303,6158
+train,nucleus_shape,irregular,granule_type,nil,188,6158
+train,nucleus_shape,irregular,granule_type,round,15,6158
+train,nucleus_shape,irregular,granule_type,small,17,6158
+train,nucleus_shape,segmented-bilobed,granule_type,coarse,214,6158
+train,nucleus_shape,segmented-bilobed,granule_type,nil,4,6158
+train,nucleus_shape,segmented-bilobed,granule_type,round,1301,6158
+train,nucleus_shape,segmented-bilobed,granule_type,small,376,6158
+train,nucleus_shape,segmented-multilobed,granule_type,coarse,135,6158
+train,nucleus_shape,segmented-multilobed,granule_type,round,339,6158
+train,nucleus_shape,segmented-multilobed,granule_type,small,250,6158
+train,nucleus_shape,unsegmented-band,granule_type,coarse,55,6158
+train,nucleus_shape,unsegmented-band,granule_type,nil,1,6158
+train,nucleus_shape,unsegmented-band,granule_type,round,196,6158
+train,nucleus_shape,unsegmented-band,granule_type,small,1333,6158
+train,nucleus_shape,unsegmented-indented,granule_type,coarse,12,6158
+train,nucleus_shape,unsegmented-indented,granule_type,nil,742,6158
+train,nucleus_shape,unsegmented-indented,granule_type,round,12,6158
+train,nucleus_shape,unsegmented-indented,granule_type,small,3,6158
+train,nucleus_shape,unsegmented-round,granule_type,coarse,19,6158
+train,nucleus_shape,unsegmented-round,granule_type,nil,628,6158
+train,nucleus_shape,unsegmented-round,granule_type,round,7,6158
+train,nucleus_shape,unsegmented-round,granule_type,small,8,6158
+train,nucleus_shape,irregular,granule_colour,nil,188,6158
+train,nucleus_shape,irregular,granule_colour,pink,16,6158
+train,nucleus_shape,irregular,granule_colour,purple,304,6158
+train,nucleus_shape,irregular,granule_colour,red,15,6158
+train,nucleus_shape,segmented-bilobed,granule_colour,nil,3,6158
+train,nucleus_shape,segmented-bilobed,granule_colour,pink,375,6158
+train,nucleus_shape,segmented-bilobed,granule_colour,purple,215,6158
+train,nucleus_shape,segmented-bilobed,granule_colour,red,1302,6158
+train,nucleus_shape,segmented-multilobed,granule_colour,pink,249,6158
+train,nucleus_shape,segmented-multilobed,granule_colour,purple,136,6158
+train,nucleus_shape,segmented-multilobed,granule_colour,red,339,6158
+train,nucleus_shape,unsegmented-band,granule_colour,nil,2,6158
+train,nucleus_shape,unsegmented-band,granule_colour,pink,1287,6158
+train,nucleus_shape,unsegmented-band,granule_colour,purple,100,6158
+train,nucleus_shape,unsegmented-band,granule_colour,red,196,6158
+train,nucleus_shape,unsegmented-indented,granule_colour,nil,742,6158
+train,nucleus_shape,unsegmented-indented,granule_colour,pink,3,6158
+train,nucleus_shape,unsegmented-indented,granule_colour,purple,12,6158
+train,nucleus_shape,unsegmented-indented,granule_colour,red,12,6158
+train,nucleus_shape,unsegmented-round,granule_colour,nil,628,6158
+train,nucleus_shape,unsegmented-round,granule_colour,pink,6,6158
+train,nucleus_shape,unsegmented-round,granule_colour,purple,21,6158
+train,nucleus_shape,unsegmented-round,granule_colour,red,7,6158
+train,nucleus_shape,irregular,granularity,no,188,6158
+train,nucleus_shape,irregular,granularity,yes,335,6158
+train,nucleus_shape,segmented-bilobed,granularity,no,3,6158
+train,nucleus_shape,segmented-bilobed,granularity,yes,1892,6158
+train,nucleus_shape,segmented-multilobed,granularity,yes,724,6158
+train,nucleus_shape,unsegmented-band,granularity,no,1,6158
+train,nucleus_shape,unsegmented-band,granularity,yes,1584,6158
+train,nucleus_shape,unsegmented-indented,granularity,no,742,6158
+train,nucleus_shape,unsegmented-indented,granularity,yes,27,6158
+train,nucleus_shape,unsegmented-round,granularity,no,628,6158
+train,nucleus_shape,unsegmented-round,granularity,yes,34,6158
+train,nuclear_cytoplasmic_ratio,high,chromatin_density,densely,709,6158
+train,nuclear_cytoplasmic_ratio,high,chromatin_density,loosely,36,6158
+train,nuclear_cytoplasmic_ratio,low,chromatin_density,densely,4911,6158
+train,nuclear_cytoplasmic_ratio,low,chromatin_density,loosely,502,6158
+train,nuclear_cytoplasmic_ratio,high,cytoplasm_vacuole,no,742,6158
+train,nuclear_cytoplasmic_ratio,high,cytoplasm_vacuole,yes,3,6158
+train,nuclear_cytoplasmic_ratio,low,cytoplasm_vacuole,no,4953,6158
+train,nuclear_cytoplasmic_ratio,low,cytoplasm_vacuole,yes,460,6158
+train,nuclear_cytoplasmic_ratio,high,cytoplasm_texture,clear,261,6158
+train,nuclear_cytoplasmic_ratio,high,cytoplasm_texture,frosted,484,6158
+train,nuclear_cytoplasmic_ratio,low,cytoplasm_texture,clear,4699,6158
+train,nuclear_cytoplasmic_ratio,low,cytoplasm_texture,frosted,714,6158
+train,nuclear_cytoplasmic_ratio,high,cytoplasm_colour,blue,480,6158
+train,nuclear_cytoplasmic_ratio,high,cytoplasm_colour,light blue,19,6158
+train,nuclear_cytoplasmic_ratio,high,cytoplasm_colour,purple blue,246,6158
+train,nuclear_cytoplasmic_ratio,low,cytoplasm_colour,blue,352,6158
+train,nuclear_cytoplasmic_ratio,low,cytoplasm_colour,light blue,4663,6158
+train,nuclear_cytoplasmic_ratio,low,cytoplasm_colour,purple blue,398,6158
+train,nuclear_cytoplasmic_ratio,high,granule_type,coarse,4,6158
+train,nuclear_cytoplasmic_ratio,high,granule_type,nil,739,6158
+train,nuclear_cytoplasmic_ratio,high,granule_type,round,1,6158
+train,nuclear_cytoplasmic_ratio,high,granule_type,small,1,6158
+train,nuclear_cytoplasmic_ratio,low,granule_type,coarse,734,6158
+train,nuclear_cytoplasmic_ratio,low,granule_type,nil,824,6158
+train,nuclear_cytoplasmic_ratio,low,granule_type,round,1869,6158
+train,nuclear_cytoplasmic_ratio,low,granule_type,small,1986,6158
+train,nuclear_cytoplasmic_ratio,high,granule_colour,nil,739,6158
+train,nuclear_cytoplasmic_ratio,high,granule_colour,pink,1,6158
+train,nuclear_cytoplasmic_ratio,high,granule_colour,purple,4,6158
+train,nuclear_cytoplasmic_ratio,high,granule_colour,red,1,6158
+train,nuclear_cytoplasmic_ratio,low,granule_colour,nil,824,6158
+train,nuclear_cytoplasmic_ratio,low,granule_colour,pink,1935,6158
+train,nuclear_cytoplasmic_ratio,low,granule_colour,purple,784,6158
+train,nuclear_cytoplasmic_ratio,low,granule_colour,red,1870,6158
+train,nuclear_cytoplasmic_ratio,high,granularity,no,739,6158
+train,nuclear_cytoplasmic_ratio,high,granularity,yes,6,6158
+train,nuclear_cytoplasmic_ratio,low,granularity,no,823,6158
+train,nuclear_cytoplasmic_ratio,low,granularity,yes,4590,6158
+train,chromatin_density,densely,cytoplasm_vacuole,no,5411,6158
+train,chromatin_density,densely,cytoplasm_vacuole,yes,209,6158
+train,chromatin_density,loosely,cytoplasm_vacuole,no,284,6158
+train,chromatin_density,loosely,cytoplasm_vacuole,yes,254,6158
+train,chromatin_density,densely,cytoplasm_texture,clear,4844,6158
+train,chromatin_density,densely,cytoplasm_texture,frosted,776,6158
+train,chromatin_density,loosely,cytoplasm_texture,clear,116,6158
+train,chromatin_density,loosely,cytoplasm_texture,frosted,422,6158
+train,chromatin_density,densely,cytoplasm_colour,blue,578,6158
+train,chromatin_density,densely,cytoplasm_colour,light blue,4589,6158
+train,chromatin_density,densely,cytoplasm_colour,purple blue,453,6158
+train,chromatin_density,loosely,cytoplasm_colour,blue,254,6158
+train,chromatin_density,loosely,cytoplasm_colour,light blue,93,6158
+train,chromatin_density,loosely,cytoplasm_colour,purple blue,191,6158
+train,chromatin_density,densely,granule_type,coarse,738,6158
+train,chromatin_density,densely,granule_type,nil,1061,6158
+train,chromatin_density,densely,granule_type,round,1856,6158
+train,chromatin_density,densely,granule_type,small,1965,6158
+train,chromatin_density,loosely,granule_type,nil,502,6158
+train,chromatin_density,loosely,granule_type,round,14,6158
+train,chromatin_density,loosely,granule_type,small,22,6158
+train,chromatin_density,densely,granule_colour,nil,1061,6158
+train,chromatin_density,densely,granule_colour,pink,1917,6158
+train,chromatin_density,densely,granule_colour,purple,785,6158
+train,chromatin_density,densely,granule_colour,red,1857,6158
+train,chromatin_density,loosely,granule_colour,nil,502,6158
+train,chromatin_density,loosely,granule_colour,pink,19,6158
+train,chromatin_density,loosely,granule_colour,purple,3,6158
+train,chromatin_density,loosely,granule_colour,red,14,6158
+train,chromatin_density,densely,granularity,no,1060,6158
+train,chromatin_density,densely,granularity,yes,4560,6158
+train,chromatin_density,loosely,granularity,no,502,6158
+train,chromatin_density,loosely,granularity,yes,36,6158
+train,cytoplasm_vacuole,no,cytoplasm_texture,clear,4828,6158
+train,cytoplasm_vacuole,no,cytoplasm_texture,frosted,867,6158
+train,cytoplasm_vacuole,yes,cytoplasm_texture,clear,132,6158
+train,cytoplasm_vacuole,yes,cytoplasm_texture,frosted,331,6158
+train,cytoplasm_vacuole,no,cytoplasm_colour,blue,666,6158
+train,cytoplasm_vacuole,no,cytoplasm_colour,light blue,4555,6158
+train,cytoplasm_vacuole,no,cytoplasm_colour,purple blue,474,6158
+train,cytoplasm_vacuole,yes,cytoplasm_colour,blue,166,6158
+train,cytoplasm_vacuole,yes,cytoplasm_colour,light blue,127,6158
+train,cytoplasm_vacuole,yes,cytoplasm_colour,purple blue,170,6158
+train,cytoplasm_vacuole,no,granule_type,coarse,736,6158
+train,cytoplasm_vacuole,no,granule_type,nil,1177,6158
+train,cytoplasm_vacuole,no,granule_type,round,1865,6158
+train,cytoplasm_vacuole,no,granule_type,small,1917,6158
+train,cytoplasm_vacuole,yes,granule_type,coarse,2,6158
+train,cytoplasm_vacuole,yes,granule_type,nil,386,6158
+train,cytoplasm_vacuole,yes,granule_type,round,5,6158
+train,cytoplasm_vacuole,yes,granule_type,small,70,6158
+train,cytoplasm_vacuole,no,granule_colour,nil,1177,6158
+train,cytoplasm_vacuole,no,granule_colour,pink,1868,6158
+train,cytoplasm_vacuole,no,granule_colour,purple,784,6158
+train,cytoplasm_vacuole,no,granule_colour,red,1866,6158
+train,cytoplasm_vacuole,yes,granule_colour,nil,386,6158
+train,cytoplasm_vacuole,yes,granule_colour,pink,68,6158
+train,cytoplasm_vacuole,yes,granule_colour,purple,4,6158
+train,cytoplasm_vacuole,yes,granule_colour,red,5,6158
+train,cytoplasm_vacuole,no,granularity,no,1176,6158
+train,cytoplasm_vacuole,no,granularity,yes,4519,6158
+train,cytoplasm_vacuole,yes,granularity,no,386,6158
+train,cytoplasm_vacuole,yes,granularity,yes,77,6158
+train,cytoplasm_texture,clear,cytoplasm_colour,blue,208,6158
+train,cytoplasm_texture,clear,cytoplasm_colour,light blue,4642,6158
+train,cytoplasm_texture,clear,cytoplasm_colour,purple blue,110,6158
+train,cytoplasm_texture,frosted,cytoplasm_colour,blue,624,6158
+train,cytoplasm_texture,frosted,cytoplasm_colour,light blue,40,6158
+train,cytoplasm_texture,frosted,cytoplasm_colour,purple blue,534,6158
+train,cytoplasm_texture,clear,granule_type,coarse,738,6158
+train,cytoplasm_texture,clear,granule_type,nil,365,6158
+train,cytoplasm_texture,clear,granule_type,round,1870,6158
+train,cytoplasm_texture,clear,granule_type,small,1987,6158
+train,cytoplasm_texture,frosted,granule_type,nil,1198,6158
+train,cytoplasm_texture,clear,granule_colour,nil,365,6158
+train,cytoplasm_texture,clear,granule_colour,pink,1936,6158
+train,cytoplasm_texture,clear,granule_colour,purple,788,6158
+train,cytoplasm_texture,clear,granule_colour,red,1871,6158
+train,cytoplasm_texture,frosted,granule_colour,nil,1198,6158
+train,cytoplasm_texture,clear,granularity,no,364,6158
+train,cytoplasm_texture,clear,granularity,yes,4596,6158
+train,cytoplasm_texture,frosted,granularity,no,1198,6158
+train,cytoplasm_colour,blue,granule_type,nil,830,6158
+train,cytoplasm_colour,blue,granule_type,round,2,6158
+train,cytoplasm_colour,light blue,granule_type,coarse,734,6158
+train,cytoplasm_colour,light blue,granule_type,nil,95,6158
+train,cytoplasm_colour,light blue,granule_type,round,1868,6158
+train,cytoplasm_colour,light blue,granule_type,small,1985,6158
+train,cytoplasm_colour,purple blue,granule_type,coarse,4,6158
+train,cytoplasm_colour,purple blue,granule_type,nil,638,6158
+train,cytoplasm_colour,purple blue,granule_type,small,2,6158
+train,cytoplasm_colour,blue,granule_colour,nil,830,6158
+train,cytoplasm_colour,blue,granule_colour,red,2,6158
+train,cytoplasm_colour,light blue,granule_colour,nil,95,6158
+train,cytoplasm_colour,light blue,granule_colour,pink,1934,6158
+train,cytoplasm_colour,light blue,granule_colour,purple,784,6158
+train,cytoplasm_colour,light blue,granule_colour,red,1869,6158
+train,cytoplasm_colour,purple blue,granule_colour,nil,638,6158
+train,cytoplasm_colour,purple blue,granule_colour,pink,2,6158
+train,cytoplasm_colour,purple blue,granule_colour,purple,4,6158
+train,cytoplasm_colour,blue,granularity,no,830,6158
+train,cytoplasm_colour,blue,granularity,yes,2,6158
+train,cytoplasm_colour,light blue,granularity,no,94,6158
+train,cytoplasm_colour,light blue,granularity,yes,4588,6158
+train,cytoplasm_colour,purple blue,granularity,no,638,6158
+train,cytoplasm_colour,purple blue,granularity,yes,6,6158
+train,granule_type,coarse,granule_colour,purple,738,6158
+train,granule_type,nil,granule_colour,nil,1562,6158
+train,granule_type,nil,granule_colour,red,1,6158
+train,granule_type,round,granule_colour,red,1870,6158
+train,granule_type,small,granule_colour,nil,1,6158
+train,granule_type,small,granule_colour,pink,1936,6158
+train,granule_type,small,granule_colour,purple,50,6158
+train,granule_type,coarse,granularity,yes,738,6158
+train,granule_type,nil,granularity,no,1562,6158
+train,granule_type,nil,granularity,yes,1,6158
+train,granule_type,round,granularity,yes,1870,6158
+train,granule_type,small,granularity,yes,1987,6158
+train,granule_colour,nil,granularity,no,1562,6158
+train,granule_colour,nil,granularity,yes,1,6158
+train,granule_colour,pink,granularity,yes,1936,6158
+train,granule_colour,purple,granularity,yes,788,6158
+train,granule_colour,red,granularity,yes,1871,6158
+validation,cell_size,big,cell_shape,irregular,182,1028
+validation,cell_size,big,cell_shape,round,380,1028
+validation,cell_size,small,cell_shape,irregular,55,1028
+validation,cell_size,small,cell_shape,round,411,1028
+validation,cell_size,big,nucleus_shape,irregular,30,1028
+validation,cell_size,big,nucleus_shape,segmented-bilobed,188,1028
+validation,cell_size,big,nucleus_shape,segmented-multilobed,81,1028
+validation,cell_size,big,nucleus_shape,unsegmented-band,156,1028
+validation,cell_size,big,nucleus_shape,unsegmented-indented,101,1028
+validation,cell_size,big,nucleus_shape,unsegmented-round,6,1028
+validation,cell_size,small,nucleus_shape,irregular,48,1028
+validation,cell_size,small,nucleus_shape,segmented-bilobed,124,1028
+validation,cell_size,small,nucleus_shape,segmented-multilobed,60,1028
+validation,cell_size,small,nucleus_shape,unsegmented-band,102,1028
+validation,cell_size,small,nucleus_shape,unsegmented-indented,36,1028
+validation,cell_size,small,nucleus_shape,unsegmented-round,96,1028
+validation,cell_size,big,nuclear_cytoplasmic_ratio,high,3,1028
+validation,cell_size,big,nuclear_cytoplasmic_ratio,low,559,1028
+validation,cell_size,small,nuclear_cytoplasmic_ratio,high,115,1028
+validation,cell_size,small,nuclear_cytoplasmic_ratio,low,351,1028
+validation,cell_size,big,chromatin_density,densely,473,1028
+validation,cell_size,big,chromatin_density,loosely,89,1028
+validation,cell_size,small,chromatin_density,densely,451,1028
+validation,cell_size,small,chromatin_density,loosely,15,1028
+validation,cell_size,big,cytoplasm_vacuole,no,485,1028
+validation,cell_size,big,cytoplasm_vacuole,yes,77,1028
+validation,cell_size,small,cytoplasm_vacuole,no,463,1028
+validation,cell_size,small,cytoplasm_vacuole,yes,3,1028
+validation,cell_size,big,cytoplasm_texture,clear,451,1028
+validation,cell_size,big,cytoplasm_texture,frosted,111,1028
+validation,cell_size,small,cytoplasm_texture,clear,372,1028
+validation,cell_size,small,cytoplasm_texture,frosted,94,1028
+validation,cell_size,big,cytoplasm_colour,blue,49,1028
+validation,cell_size,big,cytoplasm_colour,light blue,451,1028
+validation,cell_size,big,cytoplasm_colour,purple blue,62,1028
+validation,cell_size,small,cytoplasm_colour,blue,80,1028
+validation,cell_size,small,cytoplasm_colour,light blue,337,1028
+validation,cell_size,small,cytoplasm_colour,purple blue,49,1028
+validation,cell_size,big,granule_type,coarse,29,1028
+validation,cell_size,big,granule_type,nil,124,1028
+validation,cell_size,big,granule_type,round,191,1028
+validation,cell_size,big,granule_type,small,218,1028
+validation,cell_size,small,granule_type,coarse,96,1028
+validation,cell_size,small,granule_type,nil,133,1028
+validation,cell_size,small,granule_type,round,122,1028
+validation,cell_size,small,granule_type,small,115,1028
+validation,cell_size,big,granule_colour,nil,124,1028
+validation,cell_size,big,granule_colour,pink,212,1028
+validation,cell_size,big,granule_colour,purple,34,1028
+validation,cell_size,big,granule_colour,red,192,1028
+validation,cell_size,small,granule_colour,nil,133,1028
+validation,cell_size,small,granule_colour,pink,108,1028
+validation,cell_size,small,granule_colour,purple,103,1028
+validation,cell_size,small,granule_colour,red,122,1028
+validation,cell_size,big,granularity,no,124,1028
+validation,cell_size,big,granularity,yes,438,1028
+validation,cell_size,small,granularity,no,133,1028
+validation,cell_size,small,granularity,yes,333,1028
+validation,cell_shape,irregular,nucleus_shape,irregular,31,1028
+validation,cell_shape,irregular,nucleus_shape,segmented-bilobed,44,1028
+validation,cell_shape,irregular,nucleus_shape,segmented-multilobed,20,1028
+validation,cell_shape,irregular,nucleus_shape,unsegmented-band,52,1028
+validation,cell_shape,irregular,nucleus_shape,unsegmented-indented,57,1028
+validation,cell_shape,irregular,nucleus_shape,unsegmented-round,33,1028
+validation,cell_shape,round,nucleus_shape,irregular,47,1028
+validation,cell_shape,round,nucleus_shape,segmented-bilobed,268,1028
+validation,cell_shape,round,nucleus_shape,segmented-multilobed,121,1028
+validation,cell_shape,round,nucleus_shape,unsegmented-band,206,1028
+validation,cell_shape,round,nucleus_shape,unsegmented-indented,80,1028
+validation,cell_shape,round,nucleus_shape,unsegmented-round,69,1028
+validation,cell_shape,irregular,nuclear_cytoplasmic_ratio,high,38,1028
+validation,cell_shape,irregular,nuclear_cytoplasmic_ratio,low,199,1028
+validation,cell_shape,round,nuclear_cytoplasmic_ratio,high,80,1028
+validation,cell_shape,round,nuclear_cytoplasmic_ratio,low,711,1028
+validation,cell_shape,irregular,chromatin_density,densely,179,1028
+validation,cell_shape,irregular,chromatin_density,loosely,58,1028
+validation,cell_shape,round,chromatin_density,densely,745,1028
+validation,cell_shape,round,chromatin_density,loosely,46,1028
+validation,cell_shape,irregular,cytoplasm_vacuole,no,175,1028
+validation,cell_shape,irregular,cytoplasm_vacuole,yes,62,1028
+validation,cell_shape,round,cytoplasm_vacuole,no,773,1028
+validation,cell_shape,round,cytoplasm_vacuole,yes,18,1028
+validation,cell_shape,irregular,cytoplasm_texture,clear,148,1028
+validation,cell_shape,irregular,cytoplasm_texture,frosted,89,1028
+validation,cell_shape,round,cytoplasm_texture,clear,675,1028
+validation,cell_shape,round,cytoplasm_texture,frosted,116,1028
+validation,cell_shape,irregular,cytoplasm_colour,blue,53,1028
+validation,cell_shape,irregular,cytoplasm_colour,light blue,137,1028
+validation,cell_shape,irregular,cytoplasm_colour,purple blue,47,1028
+validation,cell_shape,round,cytoplasm_colour,blue,76,1028
+validation,cell_shape,round,cytoplasm_colour,light blue,651,1028
+validation,cell_shape,round,cytoplasm_colour,purple blue,64,1028
+validation,cell_shape,irregular,granule_type,coarse,15,1028
+validation,cell_shape,irregular,granule_type,nil,111,1028
+validation,cell_shape,irregular,granule_type,round,30,1028
+validation,cell_shape,irregular,granule_type,small,81,1028
+validation,cell_shape,round,granule_type,coarse,110,1028
+validation,cell_shape,round,granule_type,nil,146,1028
+validation,cell_shape,round,granule_type,round,283,1028
+validation,cell_shape,round,granule_type,small,252,1028
+validation,cell_shape,irregular,granule_colour,nil,111,1028
+validation,cell_shape,irregular,granule_colour,pink,78,1028
+validation,cell_shape,irregular,granule_colour,purple,17,1028
+validation,cell_shape,irregular,granule_colour,red,31,1028
+validation,cell_shape,round,granule_colour,nil,146,1028
+validation,cell_shape,round,granule_colour,pink,242,1028
+validation,cell_shape,round,granule_colour,purple,120,1028
+validation,cell_shape,round,granule_colour,red,283,1028
+validation,cell_shape,irregular,granularity,no,111,1028
+validation,cell_shape,irregular,granularity,yes,126,1028
+validation,cell_shape,round,granularity,no,146,1028
+validation,cell_shape,round,granularity,yes,645,1028
+validation,nucleus_shape,irregular,nuclear_cytoplasmic_ratio,high,7,1028
+validation,nucleus_shape,irregular,nuclear_cytoplasmic_ratio,low,71,1028
+validation,nucleus_shape,segmented-bilobed,nuclear_cytoplasmic_ratio,low,312,1028
+validation,nucleus_shape,segmented-multilobed,nuclear_cytoplasmic_ratio,low,141,1028
+validation,nucleus_shape,unsegmented-band,nuclear_cytoplasmic_ratio,low,258,1028
+validation,nucleus_shape,unsegmented-indented,nuclear_cytoplasmic_ratio,high,20,1028
+validation,nucleus_shape,unsegmented-indented,nuclear_cytoplasmic_ratio,low,117,1028
+validation,nucleus_shape,unsegmented-round,nuclear_cytoplasmic_ratio,high,91,1028
+validation,nucleus_shape,unsegmented-round,nuclear_cytoplasmic_ratio,low,11,1028
+validation,nucleus_shape,irregular,chromatin_density,densely,62,1028
+validation,nucleus_shape,irregular,chromatin_density,loosely,16,1028
+validation,nucleus_shape,segmented-bilobed,chromatin_density,densely,311,1028
+validation,nucleus_shape,segmented-bilobed,chromatin_density,loosely,1,1028
+validation,nucleus_shape,segmented-multilobed,chromatin_density,densely,139,1028
+validation,nucleus_shape,segmented-multilobed,chromatin_density,loosely,2,1028
+validation,nucleus_shape,unsegmented-band,chromatin_density,densely,256,1028
+validation,nucleus_shape,unsegmented-band,chromatin_density,loosely,2,1028
+validation,nucleus_shape,unsegmented-indented,chromatin_density,densely,60,1028
+validation,nucleus_shape,unsegmented-indented,chromatin_density,loosely,77,1028
+validation,nucleus_shape,unsegmented-round,chromatin_density,densely,96,1028
+validation,nucleus_shape,unsegmented-round,chromatin_density,loosely,6,1028
+validation,nucleus_shape,irregular,cytoplasm_vacuole,no,61,1028
+validation,nucleus_shape,irregular,cytoplasm_vacuole,yes,17,1028
+validation,nucleus_shape,segmented-bilobed,cytoplasm_vacuole,no,307,1028
+validation,nucleus_shape,segmented-bilobed,cytoplasm_vacuole,yes,5,1028
+validation,nucleus_shape,segmented-multilobed,cytoplasm_vacuole,no,141,1028
+validation,nucleus_shape,unsegmented-band,cytoplasm_vacuole,no,245,1028
+validation,nucleus_shape,unsegmented-band,cytoplasm_vacuole,yes,13,1028
+validation,nucleus_shape,unsegmented-indented,cytoplasm_vacuole,no,95,1028
+validation,nucleus_shape,unsegmented-indented,cytoplasm_vacuole,yes,42,1028
+validation,nucleus_shape,unsegmented-round,cytoplasm_vacuole,no,99,1028
+validation,nucleus_shape,unsegmented-round,cytoplasm_vacuole,yes,3,1028
+validation,nucleus_shape,irregular,cytoplasm_texture,clear,60,1028
+validation,nucleus_shape,irregular,cytoplasm_texture,frosted,18,1028
+validation,nucleus_shape,segmented-bilobed,cytoplasm_texture,clear,312,1028
+validation,nucleus_shape,segmented-multilobed,cytoplasm_texture,clear,141,1028
+validation,nucleus_shape,unsegmented-band,cytoplasm_texture,clear,258,1028
+validation,nucleus_shape,unsegmented-indented,cytoplasm_texture,clear,20,1028
+validation,nucleus_shape,unsegmented-indented,cytoplasm_texture,frosted,117,1028
+validation,nucleus_shape,unsegmented-round,cytoplasm_texture,clear,32,1028
+validation,nucleus_shape,unsegmented-round,cytoplasm_texture,frosted,70,1028
+validation,nucleus_shape,irregular,cytoplasm_colour,blue,12,1028
+validation,nucleus_shape,irregular,cytoplasm_colour,light blue,56,1028
+validation,nucleus_shape,irregular,cytoplasm_colour,purple blue,10,1028
+validation,nucleus_shape,segmented-bilobed,cytoplasm_colour,light blue,312,1028
+validation,nucleus_shape,segmented-multilobed,cytoplasm_colour,light blue,141,1028
+validation,nucleus_shape,unsegmented-band,cytoplasm_colour,light blue,258,1028
+validation,nucleus_shape,unsegmented-indented,cytoplasm_colour,blue,51,1028
+validation,nucleus_shape,unsegmented-indented,cytoplasm_colour,light blue,14,1028
+validation,nucleus_shape,unsegmented-indented,cytoplasm_colour,purple blue,72,1028
+validation,nucleus_shape,unsegmented-round,cytoplasm_colour,blue,66,1028
+validation,nucleus_shape,unsegmented-round,cytoplasm_colour,light blue,7,1028
+validation,nucleus_shape,unsegmented-round,cytoplasm_colour,purple blue,29,1028
+validation,nucleus_shape,irregular,granule_type,coarse,50,1028
+validation,nucleus_shape,irregular,granule_type,nil,24,1028
+validation,nucleus_shape,irregular,granule_type,small,4,1028
+validation,nucleus_shape,segmented-bilobed,granule_type,coarse,33,1028
+validation,nucleus_shape,segmented-bilobed,granule_type,round,220,1028
+validation,nucleus_shape,segmented-bilobed,granule_type,small,59,1028
+validation,nucleus_shape,segmented-multilobed,granule_type,coarse,29,1028
+validation,nucleus_shape,segmented-multilobed,granule_type,round,65,1028
+validation,nucleus_shape,segmented-multilobed,granule_type,small,47,1028
+validation,nucleus_shape,unsegmented-band,granule_type,coarse,9,1028
+validation,nucleus_shape,unsegmented-band,granule_type,round,26,1028
+validation,nucleus_shape,unsegmented-band,granule_type,small,223,1028
+validation,nucleus_shape,unsegmented-indented,granule_type,coarse,2,1028
+validation,nucleus_shape,unsegmented-indented,granule_type,nil,133,1028
+validation,nucleus_shape,unsegmented-indented,granule_type,round,2,1028
+validation,nucleus_shape,unsegmented-round,granule_type,coarse,2,1028
+validation,nucleus_shape,unsegmented-round,granule_type,nil,100,1028
+validation,nucleus_shape,irregular,granule_colour,nil,24,1028
+validation,nucleus_shape,irregular,granule_colour,pink,2,1028
+validation,nucleus_shape,irregular,granule_colour,purple,51,1028
+validation,nucleus_shape,irregular,granule_colour,red,1,1028
+validation,nucleus_shape,segmented-bilobed,granule_colour,pink,59,1028
+validation,nucleus_shape,segmented-bilobed,granule_colour,purple,33,1028
+validation,nucleus_shape,segmented-bilobed,granule_colour,red,220,1028
+validation,nucleus_shape,segmented-multilobed,granule_colour,pink,47,1028
+validation,nucleus_shape,segmented-multilobed,granule_colour,purple,29,1028
+validation,nucleus_shape,segmented-multilobed,granule_colour,red,65,1028
+validation,nucleus_shape,unsegmented-band,granule_colour,pink,212,1028
+validation,nucleus_shape,unsegmented-band,granule_colour,purple,20,1028
+validation,nucleus_shape,unsegmented-band,granule_colour,red,26,1028
+validation,nucleus_shape,unsegmented-indented,granule_colour,nil,133,1028
+validation,nucleus_shape,unsegmented-indented,granule_colour,purple,2,1028
+validation,nucleus_shape,unsegmented-indented,granule_colour,red,2,1028
+validation,nucleus_shape,unsegmented-round,granule_colour,nil,100,1028
+validation,nucleus_shape,unsegmented-round,granule_colour,purple,2,1028
+validation,nucleus_shape,irregular,granularity,no,24,1028
+validation,nucleus_shape,irregular,granularity,yes,54,1028
+validation,nucleus_shape,segmented-bilobed,granularity,yes,312,1028
+validation,nucleus_shape,segmented-multilobed,granularity,yes,141,1028
+validation,nucleus_shape,unsegmented-band,granularity,yes,258,1028
+validation,nucleus_shape,unsegmented-indented,granularity,no,133,1028
+validation,nucleus_shape,unsegmented-indented,granularity,yes,4,1028
+validation,nucleus_shape,unsegmented-round,granularity,no,100,1028
+validation,nucleus_shape,unsegmented-round,granularity,yes,2,1028
+validation,nuclear_cytoplasmic_ratio,high,chromatin_density,densely,114,1028
+validation,nuclear_cytoplasmic_ratio,high,chromatin_density,loosely,4,1028
+validation,nuclear_cytoplasmic_ratio,low,chromatin_density,densely,810,1028
+validation,nuclear_cytoplasmic_ratio,low,chromatin_density,loosely,100,1028
+validation,nuclear_cytoplasmic_ratio,high,cytoplasm_vacuole,no,117,1028
+validation,nuclear_cytoplasmic_ratio,high,cytoplasm_vacuole,yes,1,1028
+validation,nuclear_cytoplasmic_ratio,low,cytoplasm_vacuole,no,831,1028
+validation,nuclear_cytoplasmic_ratio,low,cytoplasm_vacuole,yes,79,1028
+validation,nuclear_cytoplasmic_ratio,high,cytoplasm_texture,clear,38,1028
+validation,nuclear_cytoplasmic_ratio,high,cytoplasm_texture,frosted,80,1028
+validation,nuclear_cytoplasmic_ratio,low,cytoplasm_texture,clear,785,1028
+validation,nuclear_cytoplasmic_ratio,low,cytoplasm_texture,frosted,125,1028
+validation,nuclear_cytoplasmic_ratio,high,cytoplasm_colour,blue,76,1028
+validation,nuclear_cytoplasmic_ratio,high,cytoplasm_colour,light blue,4,1028
+validation,nuclear_cytoplasmic_ratio,high,cytoplasm_colour,purple blue,38,1028
+validation,nuclear_cytoplasmic_ratio,low,cytoplasm_colour,blue,53,1028
+validation,nuclear_cytoplasmic_ratio,low,cytoplasm_colour,light blue,784,1028
+validation,nuclear_cytoplasmic_ratio,low,cytoplasm_colour,purple blue,73,1028
+validation,nuclear_cytoplasmic_ratio,high,granule_type,coarse,1,1028
+validation,nuclear_cytoplasmic_ratio,high,granule_type,nil,117,1028
+validation,nuclear_cytoplasmic_ratio,low,granule_type,coarse,124,1028
+validation,nuclear_cytoplasmic_ratio,low,granule_type,nil,140,1028
+validation,nuclear_cytoplasmic_ratio,low,granule_type,round,313,1028
+validation,nuclear_cytoplasmic_ratio,low,granule_type,small,333,1028
+validation,nuclear_cytoplasmic_ratio,high,granule_colour,nil,117,1028
+validation,nuclear_cytoplasmic_ratio,high,granule_colour,purple,1,1028
+validation,nuclear_cytoplasmic_ratio,low,granule_colour,nil,140,1028
+validation,nuclear_cytoplasmic_ratio,low,granule_colour,pink,320,1028
+validation,nuclear_cytoplasmic_ratio,low,granule_colour,purple,136,1028
+validation,nuclear_cytoplasmic_ratio,low,granule_colour,red,314,1028
+validation,nuclear_cytoplasmic_ratio,high,granularity,no,117,1028
+validation,nuclear_cytoplasmic_ratio,high,granularity,yes,1,1028
+validation,nuclear_cytoplasmic_ratio,low,granularity,no,140,1028
+validation,nuclear_cytoplasmic_ratio,low,granularity,yes,770,1028
+validation,chromatin_density,densely,cytoplasm_vacuole,no,890,1028
+validation,chromatin_density,densely,cytoplasm_vacuole,yes,34,1028
+validation,chromatin_density,loosely,cytoplasm_vacuole,no,58,1028
+validation,chromatin_density,loosely,cytoplasm_vacuole,yes,46,1028
+validation,chromatin_density,densely,cytoplasm_texture,clear,803,1028
+validation,chromatin_density,densely,cytoplasm_texture,frosted,121,1028
+validation,chromatin_density,loosely,cytoplasm_texture,clear,20,1028
+validation,chromatin_density,loosely,cytoplasm_texture,frosted,84,1028
+validation,chromatin_density,densely,cytoplasm_colour,blue,86,1028
+validation,chromatin_density,densely,cytoplasm_colour,light blue,769,1028
+validation,chromatin_density,densely,cytoplasm_colour,purple blue,69,1028
+validation,chromatin_density,loosely,cytoplasm_colour,blue,43,1028
+validation,chromatin_density,loosely,cytoplasm_colour,light blue,19,1028
+validation,chromatin_density,loosely,cytoplasm_colour,purple blue,42,1028
+validation,chromatin_density,densely,granule_type,coarse,124,1028
+validation,chromatin_density,densely,granule_type,nil,159,1028
+validation,chromatin_density,densely,granule_type,round,310,1028
+validation,chromatin_density,densely,granule_type,small,331,1028
+validation,chromatin_density,loosely,granule_type,coarse,1,1028
+validation,chromatin_density,loosely,granule_type,nil,98,1028
+validation,chromatin_density,loosely,granule_type,round,3,1028
+validation,chromatin_density,loosely,granule_type,small,2,1028
+validation,chromatin_density,densely,granule_colour,nil,159,1028
+validation,chromatin_density,densely,granule_colour,pink,318,1028
+validation,chromatin_density,densely,granule_colour,purple,137,1028
+validation,chromatin_density,densely,granule_colour,red,310,1028
+validation,chromatin_density,loosely,granule_colour,nil,98,1028
+validation,chromatin_density,loosely,granule_colour,pink,2,1028
+validation,chromatin_density,loosely,granule_colour,red,4,1028
+validation,chromatin_density,densely,granularity,no,159,1028
+validation,chromatin_density,densely,granularity,yes,765,1028
+validation,chromatin_density,loosely,granularity,no,98,1028
+validation,chromatin_density,loosely,granularity,yes,6,1028
+validation,cytoplasm_vacuole,no,cytoplasm_texture,clear,798,1028
+validation,cytoplasm_vacuole,no,cytoplasm_texture,frosted,150,1028
+validation,cytoplasm_vacuole,yes,cytoplasm_texture,clear,25,1028
+validation,cytoplasm_vacuole,yes,cytoplasm_texture,frosted,55,1028
+validation,cytoplasm_vacuole,no,cytoplasm_colour,blue,106,1028
+validation,cytoplasm_vacuole,no,cytoplasm_colour,light blue,760,1028
+validation,cytoplasm_vacuole,no,cytoplasm_colour,purple blue,82,1028
+validation,cytoplasm_vacuole,yes,cytoplasm_colour,blue,23,1028
+validation,cytoplasm_vacuole,yes,cytoplasm_colour,light blue,28,1028
+validation,cytoplasm_vacuole,yes,cytoplasm_colour,purple blue,29,1028
+validation,cytoplasm_vacuole,no,granule_type,coarse,125,1028
+validation,cytoplasm_vacuole,no,granule_type,nil,195,1028
+validation,cytoplasm_vacuole,no,granule_type,round,311,1028
+validation,cytoplasm_vacuole,no,granule_type,small,317,1028
+validation,cytoplasm_vacuole,yes,granule_type,nil,62,1028
+validation,cytoplasm_vacuole,yes,granule_type,round,2,1028
+validation,cytoplasm_vacuole,yes,granule_type,small,16,1028
+validation,cytoplasm_vacuole,no,granule_colour,nil,195,1028
+validation,cytoplasm_vacuole,no,granule_colour,pink,304,1028
+validation,cytoplasm_vacuole,no,granule_colour,purple,137,1028
+validation,cytoplasm_vacuole,no,granule_colour,red,312,1028
+validation,cytoplasm_vacuole,yes,granule_colour,nil,62,1028
+validation,cytoplasm_vacuole,yes,granule_colour,pink,16,1028
+validation,cytoplasm_vacuole,yes,granule_colour,red,2,1028
+validation,cytoplasm_vacuole,no,granularity,no,195,1028
+validation,cytoplasm_vacuole,no,granularity,yes,753,1028
+validation,cytoplasm_vacuole,yes,granularity,no,62,1028
+validation,cytoplasm_vacuole,yes,granularity,yes,18,1028
+validation,cytoplasm_texture,clear,cytoplasm_colour,blue,21,1028
+validation,cytoplasm_texture,clear,cytoplasm_colour,light blue,779,1028
+validation,cytoplasm_texture,clear,cytoplasm_colour,purple blue,23,1028
+validation,cytoplasm_texture,frosted,cytoplasm_colour,blue,108,1028
+validation,cytoplasm_texture,frosted,cytoplasm_colour,light blue,9,1028
+validation,cytoplasm_texture,frosted,cytoplasm_colour,purple blue,88,1028
+validation,cytoplasm_texture,clear,granule_type,coarse,125,1028
+validation,cytoplasm_texture,clear,granule_type,nil,52,1028
+validation,cytoplasm_texture,clear,granule_type,round,313,1028
+validation,cytoplasm_texture,clear,granule_type,small,333,1028
+validation,cytoplasm_texture,frosted,granule_type,nil,205,1028
+validation,cytoplasm_texture,clear,granule_colour,nil,52,1028
+validation,cytoplasm_texture,clear,granule_colour,pink,320,1028
+validation,cytoplasm_texture,clear,granule_colour,purple,137,1028
+validation,cytoplasm_texture,clear,granule_colour,red,314,1028
+validation,cytoplasm_texture,frosted,granule_colour,nil,205,1028
+validation,cytoplasm_texture,clear,granularity,no,52,1028
+validation,cytoplasm_texture,clear,granularity,yes,771,1028
+validation,cytoplasm_texture,frosted,granularity,no,205,1028
+validation,cytoplasm_colour,blue,granule_type,nil,129,1028
+validation,cytoplasm_colour,light blue,granule_type,coarse,125,1028
+validation,cytoplasm_colour,light blue,granule_type,nil,17,1028
+validation,cytoplasm_colour,light blue,granule_type,round,313,1028
+validation,cytoplasm_colour,light blue,granule_type,small,333,1028
+validation,cytoplasm_colour,purple blue,granule_type,nil,111,1028
+validation,cytoplasm_colour,blue,granule_colour,nil,129,1028
+validation,cytoplasm_colour,light blue,granule_colour,nil,17,1028
+validation,cytoplasm_colour,light blue,granule_colour,pink,320,1028
+validation,cytoplasm_colour,light blue,granule_colour,purple,137,1028
+validation,cytoplasm_colour,light blue,granule_colour,red,314,1028
+validation,cytoplasm_colour,purple blue,granule_colour,nil,111,1028
+validation,cytoplasm_colour,blue,granularity,no,129,1028
+validation,cytoplasm_colour,light blue,granularity,no,17,1028
+validation,cytoplasm_colour,light blue,granularity,yes,771,1028
+validation,cytoplasm_colour,purple blue,granularity,no,111,1028
+validation,granule_type,coarse,granule_colour,purple,124,1028
+validation,granule_type,coarse,granule_colour,red,1,1028
+validation,granule_type,nil,granule_colour,nil,257,1028
+validation,granule_type,round,granule_colour,red,313,1028
+validation,granule_type,small,granule_colour,pink,320,1028
+validation,granule_type,small,granule_colour,purple,13,1028
+validation,granule_type,coarse,granularity,yes,125,1028
+validation,granule_type,nil,granularity,no,257,1028
+validation,granule_type,round,granularity,yes,313,1028
+validation,granule_type,small,granularity,yes,333,1028
+validation,granule_colour,nil,granularity,no,257,1028
+validation,granule_colour,pink,granularity,yes,320,1028
+validation,granule_colour,purple,granularity,yes,137,1028
+validation,granule_colour,red,granularity,yes,314,1028
+test,cell_size,big,cell_shape,irregular,522,3098
+test,cell_size,big,cell_shape,round,1181,3098
+test,cell_size,small,cell_shape,irregular,178,3098
+test,cell_size,small,cell_shape,round,1217,3098
+test,cell_size,big,nucleus_shape,irregular,143,3098
+test,cell_size,big,nucleus_shape,segmented-bilobed,574,3098
+test,cell_size,big,nucleus_shape,segmented-multilobed,253,3098
+test,cell_size,big,nucleus_shape,unsegmented-band,412,3098
+test,cell_size,big,nucleus_shape,unsegmented-indented,296,3098
+test,cell_size,big,nucleus_shape,unsegmented-round,25,3098
+test,cell_size,small,nucleus_shape,irregular,121,3098
+test,cell_size,small,nucleus_shape,segmented-bilobed,333,3098
+test,cell_size,small,nucleus_shape,segmented-multilobed,165,3098
+test,cell_size,small,nucleus_shape,unsegmented-band,356,3098
+test,cell_size,small,nucleus_shape,unsegmented-indented,140,3098
+test,cell_size,small,nucleus_shape,unsegmented-round,280,3098
+test,cell_size,big,nuclear_cytoplasmic_ratio,high,10,3098
+test,cell_size,big,nuclear_cytoplasmic_ratio,low,1693,3098
+test,cell_size,small,nuclear_cytoplasmic_ratio,high,365,3098
+test,cell_size,small,nuclear_cytoplasmic_ratio,low,1030,3098
+test,cell_size,big,chromatin_density,densely,1451,3098
+test,cell_size,big,chromatin_density,loosely,252,3098
+test,cell_size,small,chromatin_density,densely,1360,3098
+test,cell_size,small,chromatin_density,loosely,35,3098
+test,cell_size,big,cytoplasm_vacuole,no,1478,3098
+test,cell_size,big,cytoplasm_vacuole,yes,225,3098
+test,cell_size,small,cytoplasm_vacuole,no,1375,3098
+test,cell_size,small,cytoplasm_vacuole,yes,20,3098
+test,cell_size,big,cytoplasm_texture,clear,1360,3098
+test,cell_size,big,cytoplasm_texture,frosted,343,3098
+test,cell_size,small,cytoplasm_texture,clear,1098,3098
+test,cell_size,small,cytoplasm_texture,frosted,297,3098
+test,cell_size,big,cytoplasm_colour,blue,189,3098
+test,cell_size,big,cytoplasm_colour,light blue,1335,3098
+test,cell_size,big,cytoplasm_colour,purple blue,179,3098
+test,cell_size,small,cytoplasm_colour,blue,252,3098
+test,cell_size,small,cytoplasm_colour,light blue,982,3098
+test,cell_size,small,cytoplasm_colour,purple blue,161,3098
+test,cell_size,big,granule_type,coarse,109,3098
+test,cell_size,big,granule_type,nil,389,3098
+test,cell_size,big,granule_type,round,587,3098
+test,cell_size,big,granule_type,small,618,3098
+test,cell_size,small,granule_type,coarse,238,3098
+test,cell_size,small,granule_type,nil,421,3098
+test,cell_size,small,granule_type,round,338,3098
+test,cell_size,small,granule_type,small,398,3098
+test,cell_size,big,granule_colour,nil,388,3098
+test,cell_size,big,granule_colour,pink,602,3098
+test,cell_size,big,granule_colour,purple,125,3098
+test,cell_size,big,granule_colour,red,588,3098
+test,cell_size,small,granule_colour,nil,421,3098
+test,cell_size,small,granule_colour,pink,387,3098
+test,cell_size,small,granule_colour,purple,249,3098
+test,cell_size,small,granule_colour,red,338,3098
+test,cell_size,big,granularity,no,388,3098
+test,cell_size,big,granularity,yes,1315,3098
+test,cell_size,small,granularity,no,421,3098
+test,cell_size,small,granularity,yes,974,3098
+test,cell_shape,irregular,nucleus_shape,irregular,115,3098
+test,cell_shape,irregular,nucleus_shape,segmented-bilobed,109,3098
+test,cell_shape,irregular,nucleus_shape,segmented-multilobed,73,3098
+test,cell_shape,irregular,nucleus_shape,unsegmented-band,124,3098
+test,cell_shape,irregular,nucleus_shape,unsegmented-indented,177,3098
+test,cell_shape,irregular,nucleus_shape,unsegmented-round,102,3098
+test,cell_shape,round,nucleus_shape,irregular,149,3098
+test,cell_shape,round,nucleus_shape,segmented-bilobed,798,3098
+test,cell_shape,round,nucleus_shape,segmented-multilobed,345,3098
+test,cell_shape,round,nucleus_shape,unsegmented-band,644,3098
+test,cell_shape,round,nucleus_shape,unsegmented-indented,259,3098
+test,cell_shape,round,nucleus_shape,unsegmented-round,203,3098
+test,cell_shape,irregular,nuclear_cytoplasmic_ratio,high,126,3098
+test,cell_shape,irregular,nuclear_cytoplasmic_ratio,low,574,3098
+test,cell_shape,round,nuclear_cytoplasmic_ratio,high,249,3098
+test,cell_shape,round,nuclear_cytoplasmic_ratio,low,2149,3098
+test,cell_shape,irregular,chromatin_density,densely,520,3098
+test,cell_shape,irregular,chromatin_density,loosely,180,3098
+test,cell_shape,round,chromatin_density,densely,2291,3098
+test,cell_shape,round,chromatin_density,loosely,107,3098
+test,cell_shape,irregular,cytoplasm_vacuole,no,516,3098
+test,cell_shape,irregular,cytoplasm_vacuole,yes,184,3098
+test,cell_shape,round,cytoplasm_vacuole,no,2337,3098
+test,cell_shape,round,cytoplasm_vacuole,yes,61,3098
+test,cell_shape,irregular,cytoplasm_texture,clear,400,3098
+test,cell_shape,irregular,cytoplasm_texture,frosted,300,3098
+test,cell_shape,round,cytoplasm_texture,clear,2058,3098
+test,cell_shape,round,cytoplasm_texture,frosted,340,3098
+test,cell_shape,irregular,cytoplasm_colour,blue,198,3098
+test,cell_shape,irregular,cytoplasm_colour,light blue,352,3098
+test,cell_shape,irregular,cytoplasm_colour,purple blue,150,3098
+test,cell_shape,round,cytoplasm_colour,blue,243,3098
+test,cell_shape,round,cytoplasm_colour,light blue,1965,3098
+test,cell_shape,round,cytoplasm_colour,purple blue,190,3098
+test,cell_shape,irregular,granule_type,coarse,35,3098
+test,cell_shape,irregular,granule_type,nil,367,3098
+test,cell_shape,irregular,granule_type,round,79,3098
+test,cell_shape,irregular,granule_type,small,219,3098
+test,cell_shape,round,granule_type,coarse,312,3098
+test,cell_shape,round,granule_type,nil,443,3098
+test,cell_shape,round,granule_type,round,846,3098
+test,cell_shape,round,granule_type,small,797,3098
+test,cell_shape,irregular,granule_colour,nil,367,3098
+test,cell_shape,irregular,granule_colour,pink,215,3098
+test,cell_shape,irregular,granule_colour,purple,39,3098
+test,cell_shape,irregular,granule_colour,red,79,3098
+test,cell_shape,round,granule_colour,nil,442,3098
+test,cell_shape,round,granule_colour,pink,774,3098
+test,cell_shape,round,granule_colour,purple,335,3098
+test,cell_shape,round,granule_colour,red,847,3098
+test,cell_shape,irregular,granularity,no,367,3098
+test,cell_shape,irregular,granularity,yes,333,3098
+test,cell_shape,round,granularity,no,442,3098
+test,cell_shape,round,granularity,yes,1956,3098
+test,nucleus_shape,irregular,nuclear_cytoplasmic_ratio,high,20,3098
+test,nucleus_shape,irregular,nuclear_cytoplasmic_ratio,low,244,3098
+test,nucleus_shape,segmented-bilobed,nuclear_cytoplasmic_ratio,low,907,3098
+test,nucleus_shape,segmented-multilobed,nuclear_cytoplasmic_ratio,low,418,3098
+test,nucleus_shape,unsegmented-band,nuclear_cytoplasmic_ratio,low,768,3098
+test,nucleus_shape,unsegmented-indented,nuclear_cytoplasmic_ratio,high,96,3098
+test,nucleus_shape,unsegmented-indented,nuclear_cytoplasmic_ratio,low,340,3098
+test,nucleus_shape,unsegmented-round,nuclear_cytoplasmic_ratio,high,259,3098
+test,nucleus_shape,unsegmented-round,nuclear_cytoplasmic_ratio,low,46,3098
+test,nucleus_shape,irregular,chromatin_density,densely,206,3098
+test,nucleus_shape,irregular,chromatin_density,loosely,58,3098
+test,nucleus_shape,segmented-bilobed,chromatin_density,densely,907,3098
+test,nucleus_shape,segmented-multilobed,chromatin_density,densely,417,3098
+test,nucleus_shape,segmented-multilobed,chromatin_density,loosely,1,3098
+test,nucleus_shape,unsegmented-band,chromatin_density,densely,760,3098
+test,nucleus_shape,unsegmented-band,chromatin_density,loosely,8,3098
+test,nucleus_shape,unsegmented-indented,chromatin_density,densely,236,3098
+test,nucleus_shape,unsegmented-indented,chromatin_density,loosely,200,3098
+test,nucleus_shape,unsegmented-round,chromatin_density,densely,285,3098
+test,nucleus_shape,unsegmented-round,chromatin_density,loosely,20,3098
+test,nucleus_shape,irregular,cytoplasm_vacuole,no,196,3098
+test,nucleus_shape,irregular,cytoplasm_vacuole,yes,68,3098
+test,nucleus_shape,segmented-bilobed,cytoplasm_vacuole,no,897,3098
+test,nucleus_shape,segmented-bilobed,cytoplasm_vacuole,yes,10,3098
+test,nucleus_shape,segmented-multilobed,cytoplasm_vacuole,no,417,3098
+test,nucleus_shape,segmented-multilobed,cytoplasm_vacuole,yes,1,3098
+test,nucleus_shape,unsegmented-band,cytoplasm_vacuole,no,737,3098
+test,nucleus_shape,unsegmented-band,cytoplasm_vacuole,yes,31,3098
+test,nucleus_shape,unsegmented-indented,cytoplasm_vacuole,no,310,3098
+test,nucleus_shape,unsegmented-indented,cytoplasm_vacuole,yes,126,3098
+test,nucleus_shape,unsegmented-round,cytoplasm_vacuole,no,296,3098
+test,nucleus_shape,unsegmented-round,cytoplasm_vacuole,yes,9,3098
+test,nucleus_shape,irregular,cytoplasm_texture,clear,176,3098
+test,nucleus_shape,irregular,cytoplasm_texture,frosted,88,3098
+test,nucleus_shape,segmented-bilobed,cytoplasm_texture,clear,906,3098
+test,nucleus_shape,segmented-bilobed,cytoplasm_texture,frosted,1,3098
+test,nucleus_shape,segmented-multilobed,cytoplasm_texture,clear,418,3098
+test,nucleus_shape,unsegmented-band,cytoplasm_texture,clear,768,3098
+test,nucleus_shape,unsegmented-indented,cytoplasm_texture,clear,80,3098
+test,nucleus_shape,unsegmented-indented,cytoplasm_texture,frosted,356,3098
+test,nucleus_shape,unsegmented-round,cytoplasm_texture,clear,110,3098
+test,nucleus_shape,unsegmented-round,cytoplasm_texture,frosted,195,3098
+test,nucleus_shape,irregular,cytoplasm_colour,blue,54,3098
+test,nucleus_shape,irregular,cytoplasm_colour,light blue,168,3098
+test,nucleus_shape,irregular,cytoplasm_colour,purple blue,42,3098
+test,nucleus_shape,segmented-bilobed,cytoplasm_colour,light blue,906,3098
+test,nucleus_shape,segmented-bilobed,cytoplasm_colour,purple blue,1,3098
+test,nucleus_shape,segmented-multilobed,cytoplasm_colour,blue,1,3098
+test,nucleus_shape,segmented-multilobed,cytoplasm_colour,light blue,417,3098
+test,nucleus_shape,unsegmented-band,cytoplasm_colour,blue,1,3098
+test,nucleus_shape,unsegmented-band,cytoplasm_colour,light blue,767,3098
+test,nucleus_shape,unsegmented-indented,cytoplasm_colour,blue,209,3098
+test,nucleus_shape,unsegmented-indented,cytoplasm_colour,light blue,43,3098
+test,nucleus_shape,unsegmented-indented,cytoplasm_colour,purple blue,184,3098
+test,nucleus_shape,unsegmented-round,cytoplasm_colour,blue,176,3098
+test,nucleus_shape,unsegmented-round,cytoplasm_colour,light blue,16,3098
+test,nucleus_shape,unsegmented-round,cytoplasm_colour,purple blue,113,3098
+test,nucleus_shape,irregular,granule_type,coarse,149,3098
+test,nucleus_shape,irregular,granule_type,nil,99,3098
+test,nucleus_shape,irregular,granule_type,round,8,3098
+test,nucleus_shape,irregular,granule_type,small,8,3098
+test,nucleus_shape,segmented-bilobed,granule_type,coarse,97,3098
+test,nucleus_shape,segmented-bilobed,granule_type,nil,2,3098
+test,nucleus_shape,segmented-bilobed,granule_type,round,617,3098
+test,nucleus_shape,segmented-bilobed,granule_type,small,191,3098
+test,nucleus_shape,segmented-multilobed,granule_type,coarse,67,3098
+test,nucleus_shape,segmented-multilobed,granule_type,round,206,3098
+test,nucleus_shape,segmented-multilobed,granule_type,small,145,3098
+test,nucleus_shape,unsegmented-band,granule_type,coarse,16,3098
+test,nucleus_shape,unsegmented-band,granule_type,nil,1,3098
+test,nucleus_shape,unsegmented-band,granule_type,round,85,3098
+test,nucleus_shape,unsegmented-band,granule_type,small,666,3098
+test,nucleus_shape,unsegmented-indented,granule_type,coarse,12,3098
+test,nucleus_shape,unsegmented-indented,granule_type,nil,412,3098
+test,nucleus_shape,unsegmented-indented,granule_type,round,7,3098
+test,nucleus_shape,unsegmented-indented,granule_type,small,5,3098
+test,nucleus_shape,unsegmented-round,granule_type,coarse,6,3098
+test,nucleus_shape,unsegmented-round,granule_type,nil,296,3098
+test,nucleus_shape,unsegmented-round,granule_type,round,2,3098
+test,nucleus_shape,unsegmented-round,granule_type,small,1,3098
+test,nucleus_shape,irregular,granule_colour,nil,99,3098
+test,nucleus_shape,irregular,granule_colour,pink,7,3098
+test,nucleus_shape,irregular,granule_colour,purple,150,3098
+test,nucleus_shape,irregular,granule_colour,red,8,3098
+test,nucleus_shape,segmented-bilobed,granule_colour,nil,1,3098
+test,nucleus_shape,segmented-bilobed,granule_colour,pink,187,3098
+test,nucleus_shape,segmented-bilobed,granule_colour,purple,101,3098
+test,nucleus_shape,segmented-bilobed,granule_colour,red,618,3098
+test,nucleus_shape,segmented-multilobed,granule_colour,pink,144,3098
+test,nucleus_shape,segmented-multilobed,granule_colour,purple,68,3098
+test,nucleus_shape,segmented-multilobed,granule_colour,red,206,3098
+test,nucleus_shape,unsegmented-band,granule_colour,nil,1,3098
+test,nucleus_shape,unsegmented-band,granule_colour,pink,646,3098
+test,nucleus_shape,unsegmented-band,granule_colour,purple,36,3098
+test,nucleus_shape,unsegmented-band,granule_colour,red,85,3098
+test,nucleus_shape,unsegmented-indented,granule_colour,nil,412,3098
+test,nucleus_shape,unsegmented-indented,granule_colour,pink,4,3098
+test,nucleus_shape,unsegmented-indented,granule_colour,purple,13,3098
+test,nucleus_shape,unsegmented-indented,granule_colour,red,7,3098
+test,nucleus_shape,unsegmented-round,granule_colour,nil,296,3098
+test,nucleus_shape,unsegmented-round,granule_colour,pink,1,3098
+test,nucleus_shape,unsegmented-round,granule_colour,purple,6,3098
+test,nucleus_shape,unsegmented-round,granule_colour,red,2,3098
+test,nucleus_shape,irregular,granularity,no,99,3098
+test,nucleus_shape,irregular,granularity,yes,165,3098
+test,nucleus_shape,segmented-bilobed,granularity,no,1,3098
+test,nucleus_shape,segmented-bilobed,granularity,yes,906,3098
+test,nucleus_shape,segmented-multilobed,granularity,yes,418,3098
+test,nucleus_shape,unsegmented-band,granularity,no,1,3098
+test,nucleus_shape,unsegmented-band,granularity,yes,767,3098
+test,nucleus_shape,unsegmented-indented,granularity,no,412,3098
+test,nucleus_shape,unsegmented-indented,granularity,yes,24,3098
+test,nucleus_shape,unsegmented-round,granularity,no,296,3098
+test,nucleus_shape,unsegmented-round,granularity,yes,9,3098
+test,nuclear_cytoplasmic_ratio,high,chromatin_density,densely,359,3098
+test,nuclear_cytoplasmic_ratio,high,chromatin_density,loosely,16,3098
+test,nuclear_cytoplasmic_ratio,low,chromatin_density,densely,2452,3098
+test,nuclear_cytoplasmic_ratio,low,chromatin_density,loosely,271,3098
+test,nuclear_cytoplasmic_ratio,high,cytoplasm_vacuole,no,370,3098
+test,nuclear_cytoplasmic_ratio,high,cytoplasm_vacuole,yes,5,3098
+test,nuclear_cytoplasmic_ratio,low,cytoplasm_vacuole,no,2483,3098
+test,nuclear_cytoplasmic_ratio,low,cytoplasm_vacuole,yes,240,3098
+test,nuclear_cytoplasmic_ratio,high,cytoplasm_texture,clear,121,3098
+test,nuclear_cytoplasmic_ratio,high,cytoplasm_texture,frosted,254,3098
+test,nuclear_cytoplasmic_ratio,low,cytoplasm_texture,clear,2337,3098
+test,nuclear_cytoplasmic_ratio,low,cytoplasm_texture,frosted,386,3098
+test,nuclear_cytoplasmic_ratio,high,cytoplasm_colour,blue,237,3098
+test,nuclear_cytoplasmic_ratio,high,cytoplasm_colour,light blue,8,3098
+test,nuclear_cytoplasmic_ratio,high,cytoplasm_colour,purple blue,130,3098
+test,nuclear_cytoplasmic_ratio,low,cytoplasm_colour,blue,204,3098
+test,nuclear_cytoplasmic_ratio,low,cytoplasm_colour,light blue,2309,3098
+test,nuclear_cytoplasmic_ratio,low,cytoplasm_colour,purple blue,210,3098
+test,nuclear_cytoplasmic_ratio,high,granule_type,coarse,2,3098
+test,nuclear_cytoplasmic_ratio,high,granule_type,nil,371,3098
+test,nuclear_cytoplasmic_ratio,high,granule_type,small,2,3098
+test,nuclear_cytoplasmic_ratio,low,granule_type,coarse,345,3098
+test,nuclear_cytoplasmic_ratio,low,granule_type,nil,439,3098
+test,nuclear_cytoplasmic_ratio,low,granule_type,round,925,3098
+test,nuclear_cytoplasmic_ratio,low,granule_type,small,1014,3098
+test,nuclear_cytoplasmic_ratio,high,granule_colour,nil,371,3098
+test,nuclear_cytoplasmic_ratio,high,granule_colour,purple,4,3098
+test,nuclear_cytoplasmic_ratio,low,granule_colour,nil,438,3098
+test,nuclear_cytoplasmic_ratio,low,granule_colour,pink,989,3098
+test,nuclear_cytoplasmic_ratio,low,granule_colour,purple,370,3098
+test,nuclear_cytoplasmic_ratio,low,granule_colour,red,926,3098
+test,nuclear_cytoplasmic_ratio,high,granularity,no,371,3098
+test,nuclear_cytoplasmic_ratio,high,granularity,yes,4,3098
+test,nuclear_cytoplasmic_ratio,low,granularity,no,438,3098
+test,nuclear_cytoplasmic_ratio,low,granularity,yes,2285,3098
+test,chromatin_density,densely,cytoplasm_vacuole,no,2704,3098
+test,chromatin_density,densely,cytoplasm_vacuole,yes,107,3098
+test,chromatin_density,loosely,cytoplasm_vacuole,no,149,3098
+test,chromatin_density,loosely,cytoplasm_vacuole,yes,138,3098
+test,chromatin_density,densely,cytoplasm_texture,clear,2415,3098
+test,chromatin_density,densely,cytoplasm_texture,frosted,396,3098
+test,chromatin_density,loosely,cytoplasm_texture,clear,43,3098
+test,chromatin_density,loosely,cytoplasm_texture,frosted,244,3098
+test,chromatin_density,densely,cytoplasm_colour,blue,286,3098
+test,chromatin_density,densely,cytoplasm_colour,light blue,2288,3098
+test,chromatin_density,densely,cytoplasm_colour,purple blue,237,3098
+test,chromatin_density,loosely,cytoplasm_colour,blue,155,3098
+test,chromatin_density,loosely,cytoplasm_colour,light blue,29,3098
+test,chromatin_density,loosely,cytoplasm_colour,purple blue,103,3098
+test,chromatin_density,densely,granule_type,coarse,347,3098
+test,chromatin_density,densely,granule_type,nil,533,3098
+test,chromatin_density,densely,granule_type,round,923,3098
+test,chromatin_density,densely,granule_type,small,1008,3098
+test,chromatin_density,loosely,granule_type,nil,277,3098
+test,chromatin_density,loosely,granule_type,round,2,3098
+test,chromatin_density,loosely,granule_type,small,8,3098
+test,chromatin_density,densely,granule_colour,nil,532,3098
+test,chromatin_density,densely,granule_colour,pink,981,3098
+test,chromatin_density,densely,granule_colour,purple,374,3098
+test,chromatin_density,densely,granule_colour,red,924,3098
+test,chromatin_density,loosely,granule_colour,nil,277,3098
+test,chromatin_density,loosely,granule_colour,pink,8,3098
+test,chromatin_density,loosely,granule_colour,red,2,3098
+test,chromatin_density,densely,granularity,no,532,3098
+test,chromatin_density,densely,granularity,yes,2279,3098
+test,chromatin_density,loosely,granularity,no,277,3098
+test,chromatin_density,loosely,granularity,yes,10,3098
+test,cytoplasm_vacuole,no,cytoplasm_texture,clear,2392,3098
+test,cytoplasm_vacuole,no,cytoplasm_texture,frosted,461,3098
+test,cytoplasm_vacuole,yes,cytoplasm_texture,clear,66,3098
+test,cytoplasm_vacuole,yes,cytoplasm_texture,frosted,179,3098
+test,cytoplasm_vacuole,no,cytoplasm_colour,blue,338,3098
+test,cytoplasm_vacuole,no,cytoplasm_colour,light blue,2259,3098
+test,cytoplasm_vacuole,no,cytoplasm_colour,purple blue,256,3098
+test,cytoplasm_vacuole,yes,cytoplasm_colour,blue,103,3098
+test,cytoplasm_vacuole,yes,cytoplasm_colour,light blue,58,3098
+test,cytoplasm_vacuole,yes,cytoplasm_colour,purple blue,84,3098
+test,cytoplasm_vacuole,no,granule_type,coarse,346,3098
+test,cytoplasm_vacuole,no,granule_type,nil,608,3098
+test,cytoplasm_vacuole,no,granule_type,round,922,3098
+test,cytoplasm_vacuole,no,granule_type,small,977,3098
+test,cytoplasm_vacuole,yes,granule_type,coarse,1,3098
+test,cytoplasm_vacuole,yes,granule_type,nil,202,3098
+test,cytoplasm_vacuole,yes,granule_type,round,3,3098
+test,cytoplasm_vacuole,yes,granule_type,small,39,3098
+test,cytoplasm_vacuole,no,granule_colour,nil,607,3098
+test,cytoplasm_vacuole,no,granule_colour,pink,951,3098
+test,cytoplasm_vacuole,no,granule_colour,purple,372,3098
+test,cytoplasm_vacuole,no,granule_colour,red,923,3098
+test,cytoplasm_vacuole,yes,granule_colour,nil,202,3098
+test,cytoplasm_vacuole,yes,granule_colour,pink,38,3098
+test,cytoplasm_vacuole,yes,granule_colour,purple,2,3098
+test,cytoplasm_vacuole,yes,granule_colour,red,3,3098
+test,cytoplasm_vacuole,no,granularity,no,607,3098
+test,cytoplasm_vacuole,no,granularity,yes,2246,3098
+test,cytoplasm_vacuole,yes,granularity,no,202,3098
+test,cytoplasm_vacuole,yes,granularity,yes,43,3098
+test,cytoplasm_texture,clear,cytoplasm_colour,blue,107,3098
+test,cytoplasm_texture,clear,cytoplasm_colour,light blue,2302,3098
+test,cytoplasm_texture,clear,cytoplasm_colour,purple blue,49,3098
+test,cytoplasm_texture,frosted,cytoplasm_colour,blue,334,3098
+test,cytoplasm_texture,frosted,cytoplasm_colour,light blue,15,3098
+test,cytoplasm_texture,frosted,cytoplasm_colour,purple blue,291,3098
+test,cytoplasm_texture,clear,granule_type,coarse,347,3098
+test,cytoplasm_texture,clear,granule_type,nil,170,3098
+test,cytoplasm_texture,clear,granule_type,round,925,3098
+test,cytoplasm_texture,clear,granule_type,small,1016,3098
+test,cytoplasm_texture,frosted,granule_type,nil,640,3098
+test,cytoplasm_texture,clear,granule_colour,nil,169,3098
+test,cytoplasm_texture,clear,granule_colour,pink,989,3098
+test,cytoplasm_texture,clear,granule_colour,purple,374,3098
+test,cytoplasm_texture,clear,granule_colour,red,926,3098
+test,cytoplasm_texture,frosted,granule_colour,nil,640,3098
+test,cytoplasm_texture,clear,granularity,no,169,3098
+test,cytoplasm_texture,clear,granularity,yes,2289,3098
+test,cytoplasm_texture,frosted,granularity,no,640,3098
+test,cytoplasm_colour,blue,granule_type,nil,439,3098
+test,cytoplasm_colour,blue,granule_type,round,1,3098
+test,cytoplasm_colour,blue,granule_type,small,1,3098
+test,cytoplasm_colour,light blue,granule_type,coarse,346,3098
+test,cytoplasm_colour,light blue,granule_type,nil,34,3098
+test,cytoplasm_colour,light blue,granule_type,round,924,3098
+test,cytoplasm_colour,light blue,granule_type,small,1013,3098
+test,cytoplasm_colour,purple blue,granule_type,coarse,1,3098
+test,cytoplasm_colour,purple blue,granule_type,nil,337,3098
+test,cytoplasm_colour,purple blue,granule_type,small,2,3098
+test,cytoplasm_colour,blue,granule_colour,nil,439,3098
+test,cytoplasm_colour,blue,granule_colour,pink,1,3098
+test,cytoplasm_colour,blue,granule_colour,red,1,3098
+test,cytoplasm_colour,light blue,granule_colour,nil,33,3098
+test,cytoplasm_colour,light blue,granule_colour,pink,987,3098
+test,cytoplasm_colour,light blue,granule_colour,purple,372,3098
+test,cytoplasm_colour,light blue,granule_colour,red,925,3098
+test,cytoplasm_colour,purple blue,granule_colour,nil,337,3098
+test,cytoplasm_colour,purple blue,granule_colour,pink,1,3098
+test,cytoplasm_colour,purple blue,granule_colour,purple,2,3098
+test,cytoplasm_colour,blue,granularity,no,439,3098
+test,cytoplasm_colour,blue,granularity,yes,2,3098
+test,cytoplasm_colour,light blue,granularity,no,33,3098
+test,cytoplasm_colour,light blue,granularity,yes,2284,3098
+test,cytoplasm_colour,purple blue,granularity,no,337,3098
+test,cytoplasm_colour,purple blue,granularity,yes,3,3098
+test,granule_type,coarse,granule_colour,purple,347,3098
+test,granule_type,nil,granule_colour,nil,809,3098
+test,granule_type,nil,granule_colour,red,1,3098
+test,granule_type,round,granule_colour,red,925,3098
+test,granule_type,small,granule_colour,pink,989,3098
+test,granule_type,small,granule_colour,purple,27,3098
+test,granule_type,coarse,granularity,yes,347,3098
+test,granule_type,nil,granularity,no,809,3098
+test,granule_type,nil,granularity,yes,1,3098
+test,granule_type,round,granularity,yes,925,3098
+test,granule_type,small,granularity,yes,1016,3098
+test,granule_colour,nil,granularity,no,809,3098
+test,granule_colour,pink,granularity,yes,989,3098
+test,granule_colour,purple,granularity,yes,374,3098
+test,granule_colour,red,granularity,yes,926,3098

@@ -1,0 +1,50 @@
+{
+  "input_audit_manifest": "/projects/keyi005ssd/WBCDiffusion/results/wbcattplus-audit/wbcattplus_verified_manifest.csv",
+  "manifest": "datasets/metadata/dinobloom/wbcattplus-split-manifest.csv",
+  "manifest_sha256": "811ad1d2a92fb9c19b647ca7e8cd204228801a26de8c65299dd36b51fd5c14bc",
+  "source_rows": 10298,
+  "source_split_counts": {
+    "train": 6169,
+    "test": 3099,
+    "validation": 1030
+  },
+  "exact_duplicate_groups": 14,
+  "excluded_duplicate_rows": 14,
+  "excluded_rows_by_split": {
+    "train": 11,
+    "validation": 2,
+    "test": 1
+  },
+  "kept_rows": 10284,
+  "kept_split_counts": {
+    "train": 6158,
+    "validation": 1028,
+    "test": 3098
+  },
+  "kept_class_counts": {
+    "train": {
+      "Basophil": 739,
+      "Eosinophil": 1871,
+      "Lymphocyte": 736,
+      "Monocyte": 828,
+      "Neutrophil": 1984
+    },
+    "validation": {
+      "Basophil": 124,
+      "Eosinophil": 314,
+      "Lymphocyte": 111,
+      "Monocyte": 146,
+      "Neutrophil": 333
+    },
+    "test": {
+      "Basophil": 349,
+      "Eosinophil": 926,
+      "Lymphocyte": 367,
+      "Monocyte": 445,
+      "Neutrophil": 1011
+    }
+  },
+  "remaining_exact_cross_split_duplicate_groups": 0,
+  "duplicate_decisions": "datasets/metadata/dinobloom/wbcattplus-duplicate-decisions.csv",
+  "note": "Source CSV uses 'val'; normalized to 'validation'. Exact decoded RGB-pixel duplicates are excluded deterministically. Full test references take priority when a group crosses splits."
+}

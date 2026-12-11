@@ -1,0 +1,49 @@
+experiment_id: WBC-CYTO-B-001
+status: preparation_only
+condition: class_plus_morphology
+matched_baseline: WBC-CYTO-A-001
+
+dataset:
+  name: WBCAtt+
+  attribute_manifest: data/splits/attribute_audit/wbcattplus_attribute_manifest.csv
+  image_root: /projects/_hdd/keyi005hdd/dinobloom/raw/wbcattplus/pbcseg_final_v1
+  train_split: train
+  validation_split: validation
+  held_out_test_split: test
+  duplicate_policy: use_qc_decision_keep_rows
+  image_resolution: null # must match Experiment A after implementation review
+
+model:
+  family: stable_diffusion_lora
+  source_repository: https://github.com/JanCarreras24/CytoDiff
+  source_revision: null
+  base_model_id: null
+  license_review: required
+  lora_target_modules: null
+
+conditioning:
+  fields: [label, cell_size]
+  pilot_class: Eosinophil
+  pilot_attribute: cell_size
+  pilot_values: [big, small]
+  prompt_manifest_script: scripts/build_wbcattplus_prompts.py
+  preserve_literal_dataset_values: true
+  missing_value_policy: explicit_unknown_or_exclude_after_review
+  train_prompt_manifest: data/splits/prompt_manifests/prompts_train_eosinophil_class_plus_cell_size.csv
+  validation_prompt_manifest: data/splits/prompt_manifests/prompts_validation_eosinophil_class_plus_cell_size.csv
+
+training:
+  seed: 2026
+  batch_size: null
+  learning_rate: null
+  optimizer: null
+  max_train_steps: null
+  precision: null
+
+evaluation:
+  sample_seed: 2026
+  sample_count: null # choose the same count as Experiment A
+  paired_initial_noise: true
+  target_attribute_evaluator: independent_real_data_evaluator
+  image_quality: [fid, kid, visual_review]
+  test_use: final_evaluation_only

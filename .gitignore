@@ -1,0 +1,16 @@
+# Dataset files and derived data
+/data/raw/
+/data/processed/
+
+# Model weights and run outputs
+/checkpoints/
+/logs/
+/experiments/*/checkpoints/
+/experiments/*/outputs/
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+

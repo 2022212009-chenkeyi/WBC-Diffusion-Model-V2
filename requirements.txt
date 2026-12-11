@@ -1,0 +1,2 @@
+# Dependencies for the WBCAtt+ image/mask audit script.
+Pillow>=10.0

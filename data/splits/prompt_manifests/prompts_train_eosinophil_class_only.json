@@ -1,0 +1,13 @@
+{
+  "source_manifest": "data/splits/attribute_audit/wbcattplus_attribute_manifest.csv",
+  "source_manifest_sha256": "b2c2d5cd775c7e8df74a8ab242739fdd13a7516c7fd2a90c093e3bf81fd72df2",
+  "output_file": "data/splits/prompt_manifests/prompts_train_eosinophil_class_only.csv",
+  "rows": 1871,
+  "split": "train",
+  "class_filter": "Eosinophil",
+  "attributes": [],
+  "missing_policy": "error",
+  "prefix": "peripheral blood smear image",
+  "category_values_preserved_literally": true,
+  "note": "Prompt serialization is an engineering baseline, not a validated medical-language mapping."
+}

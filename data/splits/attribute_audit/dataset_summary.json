@@ -1,0 +1,94 @@
+{
+  "source_annotations": "/projects/_hdd/keyi005hdd/dinobloom/raw/wbcattplus/annotations/pbc_attr_v1_ccrop_all.csv",
+  "source_annotations_sha256": "5061872d1eaef209231895aac66a1af2a201019755ce9d64d9bcb80408f128cd",
+  "source_split_manifest": "data/splits/wbcattplus-split-manifest.csv",
+  "source_split_manifest_sha256": "811ad1d2a92fb9c19b647ca7e8cd204228801a26de8c65299dd36b51fd5c14bc",
+  "annotation_rows": 10298,
+  "manifest_rows": 10298,
+  "kept_rows": 10284,
+  "excluded_duplicate_rows": 14,
+  "attribute_fields": [
+    "cell_size",
+    "cell_shape",
+    "nucleus_shape",
+    "nuclear_cytoplasmic_ratio",
+    "chromatin_density",
+    "cytoplasm_vacuole",
+    "cytoplasm_texture",
+    "cytoplasm_colour",
+    "granule_type",
+    "granule_colour",
+    "granularity"
+  ],
+  "kept_counts_by_split": {
+    "train": 6158,
+    "validation": 1028,
+    "test": 3098
+  },
+  "class_counts_by_split": {
+    "train": {
+      "Basophil": 739,
+      "Eosinophil": 1871,
+      "Lymphocyte": 736,
+      "Monocyte": 828,
+      "Neutrophil": 1984
+    },
+    "validation": {
+      "Basophil": 124,
+      "Eosinophil": 314,
+      "Lymphocyte": 111,
+      "Monocyte": 146,
+      "Neutrophil": 333
+    },
+    "test": {
+      "Basophil": 349,
+      "Eosinophil": 926,
+      "Lymphocyte": 367,
+      "Monocyte": 445,
+      "Neutrophil": 1011
+    }
+  },
+  "missing_values_by_attribute_and_split": {
+    "train": {
+      "cell_size": 0,
+      "cell_shape": 0,
+      "nucleus_shape": 0,
+      "nuclear_cytoplasmic_ratio": 0,
+      "chromatin_density": 0,
+      "cytoplasm_vacuole": 0,
+      "cytoplasm_texture": 0,
+      "cytoplasm_colour": 0,
+      "granule_type": 0,
+      "granule_colour": 0,
+      "granularity": 0
+    },
+    "validation": {
+      "cell_size": 0,
+      "cell_shape": 0,
+      "nucleus_shape": 0,
+      "nuclear_cytoplasmic_ratio": 0,
+      "chromatin_density": 0,
+      "cytoplasm_vacuole": 0,
+      "cytoplasm_texture": 0,
+      "cytoplasm_colour": 0,
+      "granule_type": 0,
+      "granule_colour": 0,
+      "granularity": 0
+    },
+    "test": {
+      "cell_size": 0,
+      "cell_shape": 0,
+      "nucleus_shape": 0,
+      "nuclear_cytoplasmic_ratio": 0,
+      "chromatin_density": 0,
+      "cytoplasm_vacuole": 0,
+      "cytoplasm_texture": 0,
+      "cytoplasm_colour": 0,
+      "granule_type": 0,
+      "granule_colour": 0,
+      "granularity": 0
+    }
+  },
+  "output_manifest": "data/splits/attribute_audit/wbcattplus_attribute_manifest.csv",
+  "note": "Official label strings are preserved. Empty attributes remain missing, not negative. Attribute counts exclude exact-duplicate rows marked for exclusion."
+}

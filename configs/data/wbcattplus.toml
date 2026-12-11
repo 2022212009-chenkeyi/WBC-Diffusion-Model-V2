@@ -1,0 +1,22 @@
+[dataset]
+name = "WBCAtt+"
+source = "Hugging Face apple2373/wbcattplus; downloaded previously; do not redownload"
+download_archive = "/projects/_hdd/keyi005hdd/dinobloom/raw/wbcattplus/pbcseg_final_v1.tar"
+image_mask_root = "/projects/_hdd/keyi005hdd/dinobloom/raw/wbcattplus/pbcseg_final_v1"
+annotations_root = "/projects/_hdd/keyi005hdd/dinobloom/raw/wbcattplus/annotations"
+annotations_all = "/projects/_hdd/keyi005hdd/dinobloom/raw/wbcattplus/annotations/pbc_attr_v1_ccrop_all.csv"
+frozen_split_manifest = "data/splits/wbcattplus-split-manifest.csv"
+duplicate_decisions = "data/splits/wbcattplus-duplicate-decisions.csv"
+license = "MIT (as recorded from the dataset page on 2026-11-07; recheck before redistribution)"
+
+[audit]
+download_audit_date = "2026-11-07"
+full_integrity_audit_date = "2026-11-08"
+source_images = 10298
+source_masks = 10298
+kept_after_exact_duplicate_exclusion = 10284
+train = 6158
+validation = 1028
+test = 3098
+manifest_sha256 = "811ad1d2a92fb9c19b647ca7e8cd204228801a26de8c65299dd36b51fd5c14bc"
+patient_or_slide_ids_available = false

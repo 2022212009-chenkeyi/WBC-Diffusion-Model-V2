@@ -1,0 +1,16 @@
+split,class,count,denominator,fraction
+train,Basophil,739,6158,0.12000650
+train,Eosinophil,1871,6158,0.30383241
+train,Lymphocyte,736,6158,0.11951932
+train,Monocyte,828,6158,0.13445924
+train,Neutrophil,1984,6158,0.32218253
+validation,Basophil,124,1028,0.12062257
+validation,Eosinophil,314,1028,0.30544747
+validation,Lymphocyte,111,1028,0.10797665
+validation,Monocyte,146,1028,0.14202335
+validation,Neutrophil,333,1028,0.32392996
+test,Basophil,349,3098,0.11265332
+test,Eosinophil,926,3098,0.29890252
+test,Lymphocyte,367,3098,0.11846352
+test,Monocyte,445,3098,0.14364106
+test,Neutrophil,1011,3098,0.32633957
