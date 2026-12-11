@@ -26,6 +26,9 @@ conditioning:
   pilot_class: Eosinophil
   pilot_attribute: cell_size
   pilot_values: [big, small]
+  cell_size_definition: "big if WBC diameter is greater than twice the neighboring RBC diameter"
+  cell_size_definition_source: https://papers.nips.cc/paper/2023/file/9f34484e5b8d87f09cc58c292a1c9f5d-Paper-Datasets_and_Benchmarks.pdf
+  verify_rbc_context_in_crops: required_before_training
   prompt_manifest_script: scripts/build_wbcattplus_prompts.py
   preserve_literal_dataset_values: true
   missing_value_policy: explicit_unknown_or_exclude_after_review
