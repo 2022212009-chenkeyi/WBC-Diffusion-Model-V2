@@ -1,0 +1,49 @@
+{
+  "status": "completed_validation_audit",
+  "split": "validation_only",
+  "class": "Eosinophil",
+  "rows": 314,
+  "scored": 314,
+  "coverage": 1.0,
+  "known_mask_mapping": {
+    "0": "others",
+    "1": "cytoplasm",
+    "2": "nucleus",
+    "3": "platelets",
+    "4": "RBC",
+    "5": "vacuoles"
+  },
+  "fixed_proxy": "8-connected WBC area=(cytoplasm+nucleus+vacuoles); equivalent diameter compared with median equivalent diameter of up to 5 nearest local 8-connected RBC components (area>=20 pixels); big iff ratio>2; no threshold tuning",
+  "accuracy": 0.6019108280254777,
+  "macro_f1": 0.5935632850441643,
+  "per_value": {
+    "big": {
+      "precision": 0.935064935064935,
+      "recall": 0.375,
+      "f1": 0.5353159851301116,
+      "support_scored": 192,
+      "median_mask_ratio": 1.9323281900561444
+    },
+    "small": {
+      "precision": 0.4936708860759494,
+      "recall": 0.9590163934426229,
+      "f1": 0.6518105849582172,
+      "support_scored": 122,
+      "median_mask_ratio": 1.677512783179139
+    }
+  },
+  "confusion_matrix_rows_true_columns_predicted": [
+    [
+      72,
+      120
+    ],
+    [
+      5,
+      117
+    ]
+  ],
+  "unscored_reasons": {
+    "multiple_wbc_components": 17
+  },
+  "limitation": "Semantic masks are not instance masks. Touching/fragmented RBCs can merge or split; this proxy must not be used for generated images without a validated segmenter and visual review."
+}

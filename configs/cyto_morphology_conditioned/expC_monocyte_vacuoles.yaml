@@ -1,0 +1,96 @@
+experiment_id: WBC-CYTO-C-001
+status: prepared_not_submitted
+design: two_training_runs_four_generation_conditions
+
+dataset:
+  name: WBCAtt+
+  source_annotations: /projects/_hdd/keyi005hdd/dinobloom/raw/wbcattplus/annotations/pbc_attr_v1_ccrop_all.csv
+  frozen_attribute_manifest: data/splits/attribute_audit/wbcattplus_attribute_manifest.csv
+  split_manifest: data/splits/wbcattplus-split-manifest.csv
+  split_manifest_sha256: 811ad1d2a92fb9c19b647ca7e8cd204228801a26de8c65299dd36b51fd5c14bc
+  image_root: /projects/_hdd/keyi005hdd/dinobloom/raw/wbcattplus/pbcseg_final_v1
+  class_names: [Basophil, Eosinophil, Lymphocyte, Monocyte, Neutrophil]
+  expected_counts:
+    train: {Basophil: 739, Eosinophil: 1871, Lymphocyte: 736, Monocyte: 828, Neutrophil: 1984}
+    validation: {Basophil: 124, Eosinophil: 314, Lymphocyte: 111, Monocyte: 146, Neutrophil: 333}
+    test: {Basophil: 349, Eosinophil: 926, Lymphocyte: 367, Monocyte: 445, Neutrophil: 1011}
+  expected_total: {train: 6158, validation: 1028, test: 3098}
+  duplicate_policy: frozen_qc_decision_keep_rows
+
+model:
+  base_model_id: sd2-community/stable-diffusion-2-1-base
+  base_model_revision: 4e63672c03103b6c636b8fb4119ba982469b2955
+  base_model_snapshot: /projects/keyi005ssd/hf-cache/models--sd2-community--stable-diffusion-2-1-base/snapshots/4e63672c03103b6c636b8fb4119ba982469b2955
+  source_repository: https://github.com/JanCarreras24/CytoDiff
+  source_revision: 2e6c6715cd82003a399d5253f9aea1af8c2764be
+  initialize_from_base_only: true
+  reuse_experiment_adapter: false
+  lora_rank: 16
+  train_text_encoder: true
+  train_unet: true
+  gradient_checkpointing: false
+
+conditioning:
+  target_class: Monocyte
+  target_attribute: cytoplasm_vacuole
+  allowed_values: ["yes", "no"]
+  variants:
+    C1:
+      name: short
+      monocyte_yes: A monocyte with cytoplasmic vacuoles.
+      monocyte_no: A monocyte without cytoplasmic vacuoles.
+    C2:
+      name: visual_definition
+      monocyte_yes: A monocyte with visible cytoplasmic vacuoles, appearing as clear, round, bubble-like structures within the cytoplasm.
+      monocyte_no: A monocyte without visible cytoplasmic vacuoles, with no visible clear, round, bubble-like structures within the cytoplasm.
+  non_monocyte_template:
+    "yes": A {class_lower} with cytoplasmic vacuoles.
+    "no": A {class_lower} without cytoplasmic vacuoles.
+  clip_max_tokens: 77
+  missing_attribute_policy: error
+
+training:
+  seed: 2026
+  resolution: 512
+  batch_size: 1
+  learning_rate: 0.0001
+  optimizer: AdamW
+  lr_scheduler: cosine
+  lr_warmup_steps: 100
+  epochs: 10
+  max_train_steps: 61580
+  precision: fp16
+  gradient_accumulation_steps: 1
+  dataloader_num_workers: 0
+  checkpointing_steps: 6158
+  checkpoints_total_limit: 10
+  validation_batch_size: 1
+  checkpoint_selection: lowest_fixed_noise_validation_denoising_loss_over_all_1028_rows
+
+generation:
+  sample_count_per_condition: 926
+  seed_range: [2026, 2951]
+  resolution: 512
+  scheduler: DPMSolverMultistepScheduler
+  inference_steps: 25
+  guidance_scale: 7.5
+  conditions: [C1-YES, C1-NO, C2-YES, C2-NO]
+
+evaluation:
+  class_evaluator: /projects/keyi005ssd/WBCDiffusion-v2-runs/expA-evaluator/1788639/best_classifier.pt
+  vacuole_evaluator_train: {Monocyte: 828, "yes": 388, "no": 440}
+  vacuole_evaluator_validation: {Monocyte: 146, "yes": 62, "no": 84}
+  vacuole_evaluator_test: {Monocyte: 445, "yes": 203, "no": 242}
+  kid_subset_size: 400
+  fid_kid_test_reference: Monocyte-only held-out test images
+  test_use: final_evaluation_only
+
+parallel:
+  partition: cluster02
+  gpu_type: a6000
+  gpus_per_job: 1
+  cpus_per_job: 4
+  memory_per_job: 22G
+  walltime: 2-00:00:00
+  qos_expected_max_jobs_per_user: 2
+  qos_expected_max_a6000_per_user: 2

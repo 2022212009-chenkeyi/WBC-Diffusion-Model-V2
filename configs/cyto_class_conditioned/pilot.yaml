@@ -1,5 +1,5 @@
 experiment_id: WBC-CYTO-A-001
-status: preparation_only
+status: training_complete_evaluation_pending
 condition: class_only
 
 dataset:
@@ -10,15 +10,20 @@ dataset:
   validation_split: validation
   held_out_test_split: test
   duplicate_policy: use_qc_decision_keep_rows
-  image_resolution: null # set after reviewing the selected CytoDiff code and license-compatible checkpoint
+  image_resolution: 512
 
 model:
   family: stable_diffusion_lora
   source_repository: https://github.com/JanCarreras24/CytoDiff
-  source_revision: null
-  base_model_id: null
-  license_review: required
-  lora_target_modules: null
+  source_revision: 2e6c6715cd82003a399d5253f9aea1af8c2764be
+  base_model_id: sd2-community/stable-diffusion-2-1-base
+  base_model_license: CreativeML Open RAIL++-M (as stated on the model card)
+  base_model_revision: 4e63672c03103b6c636b8fb4119ba982469b2955
+  license_review: model_card_checked; exact_weight_revision_pinned
+  lora_target_modules:
+    unet: [to_k, to_q, to_v, to_out.0, add_k_proj, add_v_proj]
+    text_encoder: [q_proj, k_proj, v_proj, out_proj]
+  lora_rank: 16
 
 conditioning:
   fields: [label]
@@ -30,15 +35,25 @@ conditioning:
 
 training:
   seed: 2026
-  batch_size: null
-  learning_rate: null
-  optimizer: null
-  max_train_steps: null
-  precision: null
+  batch_size: 1
+  learning_rate: 0.0001
+  optimizer: AdamW
+  epochs: 10
+  max_train_steps: 18710
+  precision: fp16
+  smoke_train_samples: 2
+  smoke_epochs: 1
+  gradient_checkpointing: false
+  validation_batch_size: 1
+  validation_every_epoch: true
+  checkpoint_selection: lowest_fixed_noise_validation_denoising_loss
 
 evaluation:
   sample_seed: 2026
-  sample_count: null
+  sample_count: 4_per_epoch_plus_4_final_preview
+  selected_epoch: 10
+  selected_global_step: 18710
+  best_validation_denoising_loss: 0.11812149205209485
   image_quality: [fid, kid, visual_review]
   class_fidelity: independent_classifier
   leakage_check: nearest_neighbor_against_training_images

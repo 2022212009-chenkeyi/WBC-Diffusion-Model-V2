@@ -1,12 +1,22 @@
 # Dataset files and derived data
 /data/raw/
 /data/processed/
+/data/WBCAttplus_originals
 
 # Model weights and run outputs
 /checkpoints/
 /logs/
 /experiments/*/checkpoints/
 /experiments/*/outputs/
+/artifacts/expA/generated-assets/
+/artifacts/expA/evaluation_samples/
+/artifacts/expA/generated.md
+/artifacts/expB/images/
+/artifacts/expB/paired_comparison/
+/artifacts/expB/generated-assets/
+/artifacts/expB/big/
+/artifacts/expB/small/
+/artifacts/expB/index.md
 
 # Python cache and local environments
 __pycache__/

@@ -1,0 +1,11 @@
+# Narrow runtime set from CytoDiff's published environment lock.
+# PyTorch 2.8.0+cu128 and torchvision are reused from the existing shared
+# environment through a separate venv with --system-site-packages.
+accelerate==1.4.0
+diffusers==0.32.2
+huggingface-hub==0.29.2
+peft==0.14.0
+PyYAML==6.0.2
+safetensors==0.5.2
+tensorboard==2.18.0
+transformers==4.49.0

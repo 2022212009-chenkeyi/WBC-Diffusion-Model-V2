@@ -1,0 +1,175 @@
+{
+  "experiment_id": "WBC-CYTO-C-001",
+  "status": "prompts_prepared_and_validated",
+  "config_path": "/home/keyi005/WBCDiffusion-v2/configs/cyto_morphology_conditioned/expC_monocyte_vacuoles.yaml",
+  "config_sha256": "6b16ea33e16d1de19d350ebe2a32bca0b37ff9df92b4f0979b66b632e1afcc82",
+  "attribute_manifest": "/home/keyi005/WBCDiffusion-v2/data/splits/attribute_audit/wbcattplus_attribute_manifest.csv",
+  "attribute_manifest_sha256": "b2c2d5cd775c7e8df74a8ab242739fdd13a7516c7fd2a90c093e3bf81fd72df2",
+  "source_manifest_rows": 10298,
+  "kept_rows_after_frozen_duplicate_qc": 10284,
+  "excluded_exact_duplicate_rows": 14,
+  "split_manifest_sha256": "811ad1d2a92fb9c19b647ca7e8cd204228801a26de8c65299dd36b51fd5c14bc",
+  "tokenizer_path": "/projects/_ssd/keyi005ssd/hf-cache/models--sd2-community--stable-diffusion-2-1-base/snapshots/4e63672c03103b6c636b8fb4119ba982469b2955/tokenizer",
+  "tokenizer_model_max_length": 77,
+  "prompt_rows_by_variant_and_split": {
+    "C1": {
+      "train": 6158,
+      "validation": 1028,
+      "test": 3098
+    },
+    "C2": {
+      "train": 6158,
+      "validation": 1028,
+      "test": 3098
+    }
+  },
+  "class_value_counts_by_variant_and_split": {
+    "C1": {
+      "train": {
+        "Basophil": {
+          "yes": 2,
+          "no": 737
+        },
+        "Eosinophil": {
+          "yes": 5,
+          "no": 1866
+        },
+        "Lymphocyte": {
+          "yes": 0,
+          "no": 736
+        },
+        "Monocyte": {
+          "yes": 388,
+          "no": 440
+        },
+        "Neutrophil": {
+          "yes": 68,
+          "no": 1916
+        }
+      },
+      "validation": {
+        "Basophil": {
+          "yes": 0,
+          "no": 124
+        },
+        "Eosinophil": {
+          "yes": 2,
+          "no": 312
+        },
+        "Lymphocyte": {
+          "yes": 0,
+          "no": 111
+        },
+        "Monocyte": {
+          "yes": 62,
+          "no": 84
+        },
+        "Neutrophil": {
+          "yes": 16,
+          "no": 317
+        }
+      },
+      "test": {
+        "Basophil": {
+          "yes": 1,
+          "no": 348
+        },
+        "Eosinophil": {
+          "yes": 3,
+          "no": 923
+        },
+        "Lymphocyte": {
+          "yes": 0,
+          "no": 367
+        },
+        "Monocyte": {
+          "yes": 203,
+          "no": 242
+        },
+        "Neutrophil": {
+          "yes": 38,
+          "no": 973
+        }
+      }
+    },
+    "C2": {
+      "train": {
+        "Basophil": {
+          "yes": 2,
+          "no": 737
+        },
+        "Eosinophil": {
+          "yes": 5,
+          "no": 1866
+        },
+        "Lymphocyte": {
+          "yes": 0,
+          "no": 736
+        },
+        "Monocyte": {
+          "yes": 388,
+          "no": 440
+        },
+        "Neutrophil": {
+          "yes": 68,
+          "no": 1916
+        }
+      },
+      "validation": {
+        "Basophil": {
+          "yes": 0,
+          "no": 124
+        },
+        "Eosinophil": {
+          "yes": 2,
+          "no": 312
+        },
+        "Lymphocyte": {
+          "yes": 0,
+          "no": 111
+        },
+        "Monocyte": {
+          "yes": 62,
+          "no": 84
+        },
+        "Neutrophil": {
+          "yes": 16,
+          "no": 317
+        }
+      },
+      "test": {
+        "Basophil": {
+          "yes": 1,
+          "no": 348
+        },
+        "Eosinophil": {
+          "yes": 3,
+          "no": 923
+        },
+        "Lymphocyte": {
+          "yes": 0,
+          "no": 367
+        },
+        "Monocyte": {
+          "yes": 203,
+          "no": 242
+        },
+        "Neutrophil": {
+          "yes": 38,
+          "no": 973
+        }
+      }
+    }
+  },
+  "non_monocyte_prompts_identical_across_variants": true,
+  "all_prompts_at_or_below_clip_limit": true,
+  "missing_or_invalid_attribute_labels": 0,
+  "prompt_manifest_sha256": {
+    "c1_train.csv": "211153142a85d7ee6813e0182e3c17b8ca7051b5b44c1c2dc37cd8e870614d04",
+    "c1_validation.csv": "28131a0bbdef67fd24985ccea9319a165b2c664221b5b5a4620f7c0aca8ac4b2",
+    "c1_test.csv": "33693c3662673e42a0ed5a94a0cb0bcc1d9bedbd27e86ea976f4c583e73eb6f5",
+    "c2_train.csv": "cd13b84c41a6323fbda9d436c0220fdc6d65099461e27c1e8c7b7de6775f0759",
+    "c2_validation.csv": "42a22bdebb4d680ee9f6ff3a83d123413a0271b1c69df8dc8f79ee08f5d5876b",
+    "c2_test.csv": "e143528b5b071e8d32ad9fdc63d0d2bbad3a5bb960054c7e218d22e43ed1df56"
+  }
+}

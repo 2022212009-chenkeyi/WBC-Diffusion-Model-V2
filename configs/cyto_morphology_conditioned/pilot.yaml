@@ -1,5 +1,5 @@
 experiment_id: WBC-CYTO-B-001
-status: preparation_only
+status: completed_pending_researcher_review
 condition: class_plus_morphology
 matched_baseline: WBC-CYTO-A-001
 
@@ -11,15 +11,20 @@ dataset:
   validation_split: validation
   held_out_test_split: test
   duplicate_policy: use_qc_decision_keep_rows
-  image_resolution: null # must match Experiment A after implementation review
+  image_resolution: 512 # matched to Experiment A
 
 model:
   family: stable_diffusion_lora
   source_repository: https://github.com/JanCarreras24/CytoDiff
-  source_revision: null
-  base_model_id: null
-  license_review: required
-  lora_target_modules: null
+  source_revision: 2e6c6715cd82003a399d5253f9aea1af8c2764be
+  base_model_id: sd2-community/stable-diffusion-2-1-base
+  base_model_revision: 4e63672c03103b6c636b8fb4119ba982469b2955
+  base_model_license: CreativeML Open RAIL++-M (as stated on the model card)
+  license_review: model_card_checked; exact_weight_revision_pinned
+  lora_target_modules:
+    unet: [to_k, to_q, to_v, to_out.0, add_k_proj, add_v_proj]
+    text_encoder: [q_proj, k_proj, v_proj, out_proj]
+  lora_rank: 16
 
 conditioning:
   fields: [label, cell_size]
@@ -37,16 +42,24 @@ conditioning:
 
 training:
   seed: 2026
-  batch_size: null
-  learning_rate: null
-  optimizer: null
-  max_train_steps: null
-  precision: null
+  batch_size: 1
+  learning_rate: 0.0001
+  optimizer: AdamW
+  epochs: 10
+  max_train_steps: 18710
+  precision: fp16
+  gradient_checkpointing: false
+  train_text_encoder: true
+  selection_rule: lowest fixed-noise validation denoising loss with per-image prompts
 
 evaluation:
   sample_seed: 2026
-  sample_count: null # choose the same count as Experiment A
+  sample_count_per_condition: 926 # match Experiment A; B1 and B2 each use 926 paired seeds
+  conditions: [big, small]
+  seed_range: [2026, 2951]
   paired_initial_noise: true
   target_attribute_evaluator: independent_real_data_evaluator
   image_quality: [fid, kid, visual_review]
+  fid_kid_mixture: "926 images: 566 big + 360 small, proportions fixed from validation split"
+  mask_area_proxy: exploratory_only # validation proxy was not sufficiently reliable
   test_use: final_evaluation_only
