@@ -60,3 +60,12 @@ B 的类别控制结果继续较强，但属性结果明显不对称：big promp
 - same-seed 对比图：`artifacts/expB/paired_comparison/page-01.png` 至 `page-03.png`
 - 图库：`artifacts/expB/index.md`
 - 最终结果：`/projects/keyi005ssd/WBCDiffusion-v2-runs/expB-final-evaluation/1791523/expB_final_evaluation.json`
+
+
+
+我的记录：
+1、由于big和small的训练样本不平衡，big的样本数量远大于small，所以猜测模型没能更好的学会small的形态。
+2、所以在实验C中，更换为研究cytoplasm_vacuoles = yes/no in monocytes (MO)，这个attribute类别更加均衡，更可以看出模型能否学会形态并生成指定的形态结构。
+3、为了让训练出来的模型更具有可扩展性，可以适应更多种类的WBC而不是训练单一种类、生成单一种类，在实验C中直接输入WBCAtt+的全类别数据集，而不是单一EO/MO subset。
+4、C1和C2对比可以探讨加入文本特征描述而不是单纯的属性标签，是否会让生成结果更逼真？
+5、文本encoder和编码encoder都是输入方式，如果输入的信息足够丰富，那么输入方式可能不会有太大差别，但是还需要设计实验进行验证？
