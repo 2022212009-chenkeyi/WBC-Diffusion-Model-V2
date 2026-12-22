@@ -17,6 +17,7 @@
 /artifacts/expB/big/
 /artifacts/expB/small/
 /artifacts/expB/index.md
+/artifacts/expC/generated-images/
 
 # Python cache and local environments
 __pycache__/
