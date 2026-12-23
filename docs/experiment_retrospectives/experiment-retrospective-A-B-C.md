@@ -122,34 +122,32 @@ Monocyte 目标 prompt：
 - 训练任务输出、checkpoint、运行状态、日志、临时目录和模型缓存均独立。模型 snapshot 只读并离线加载。
 - C 训练 checkpoint 计划由全体 1,028 张 validation 的固定噪声去噪损失选择。Test 不进入训练或 checkpoint 选择。
 
-### C 后续生成与评价计划
+### C 生成、评价与结果
 
-每个生成条件计划 926 张，C1/C2 的 YES/NO 都用相同 seed 列表（2026–2951）、512 resolution、25 steps、guidance 7.5。待 checkpoint 完成且协议锁定后，再生成四组图。
+C1/C2 各生成 YES、NO 926 张，四组都使用 seeds 2026–2951、512×512、25 steps、guidance 7.5。独立类别评价器对 YES 两组全部判 Monocyte；NO 两组各 922/926 判 Monocyte，4 张判为 Lymphocyte。
 
-评价分几层：
+独立空泡评价器在真实 MO train 828 张训练、validation 146 张选 checkpoint 和阈值；选 epoch 13，validation macro-F1 92.41%、balanced accuracy 93.24%，阈值 0.43。它在独立真实 MO test 445 张上的 accuracy 86.97%、macro-F1 86.91%、balanced accuracy 87.06%；真实 test 混淆矩阵（NO/YES 行，NO/YES 列）为 `[[208,34],[24,179]]`。因此生成图分类率仍是有误差的评价器估计。
 
-1. **类别是否仍对：**使用 A 中独立五类 ResNet 分类器，报告四组 Monocyte 预测比例和置信度分布。
-2. **vacuole 是否可控：**需要另训练独立二分类器，只用真实 Monocyte train 训练、validation 选模型/阈值、test 只做最终真实数据指标；报告真实 test accuracy、precision、recall、macro-F1、confusion matrix，以及生成图中被判 YES 的比例。比较 `ΔP = P(YES|prompt YES)-P(YES|prompt NO)`，再比较 C1 与 C2 的 ΔP。
-3. **分布指标：**按相同设置计算 FID/KID；Monocyte test reference 有 445 张，KID subset 固定 400。它们作为辅助结果，不单独判断结构和生物学质量。
-4. **图像与生物学检查：**随机样本、低置信度样本、同 seed 配对图；看空泡是否在 cytoplasm、是否异常巨大、细胞核及整体 Monocyte 形态是否合理。没有专家评审时明确标注为非专家视觉检查。
-5. **非目标稳定性：**记录类别保持、核和细胞质外观等观察。现成的全属性生成图评价器并不存在，因此不能只靠 vacuole 分类器就宣称“其它形态没有变化”。
+| 条件 | 生成图被判 YES 的比例 | 平均 YES 概率 | 相对条件的 FID | KID |
+|---|---:|---:|---:|---:|
+| C1-YES | 99.57% | 0.9857 | 89.60 | 0.10925 ± 0.00181 |
+| C1-NO | 17.39% | 0.2006 | 86.58 | 0.10731 ± 0.00215 |
+| C2-YES | 100.00% | 0.9942 | 91.95 | 0.11265 ± 0.00199 |
+| C2-NO | 23.22% | 0.2363 | 79.45 | 0.09369 ± 0.00193 |
 
-### C 当前实际状态（作业 1805434、1805435）
+FID/KID 都使用同一批 445 张真实 MO test 作参考，Inception-v3 2,048 维，KID subset 400 / 50 subsets。各生成条件与真实 test 的 YES/NO 混合比例不同，因此这些数值只能作为辅助的分布差异指标，不能当作单独的图像质量或医学真实性评分。
 
-截至本报告更新时，C1 job `1805434` 和 C2 job `1805435` 都是 `RUNNING`，在 `gpu-a6000-1` 上各自获得独立 GPU。两边已成功完成五类数据 stage 和 prompt 配置；run metadata 记录 train=6,158、validation=1,028、test 未读取，基础模型 revision 一致，fresh LoRA 初始化为 true，且没有加载 A/B adapter。两份 checkpoint 尚未完成，因此目前没有 C 生成结果或评价结果。
+目标条件分离度 `ΔP=P(YES|prompt YES)-P(YES|prompt NO)`：C1 **0.8218**，C2 **0.7678**。C2 的 YES 组略高，但 NO 组误报也更多；净分离度反而比简短提示低约 5.4 个百分点。平均 YES 概率配对差为 C1 0.7850、C2 0.7579。结果不支持“加入视觉定义后整体可控性提高”。
 
-当前输出根目录：
+对每个条件抽查 4 张随机和 4 张低置信度图，共 32 张。YES 图普遍出现胞质内圆形浅色空泡样结构；NO 图仍有部分空泡样结构，尤其是评价器误判的例子。抽查中整体常见一个 Monocyte 样细胞和周围 RBC 样细胞，也可见少量游离紫色结构及形态变化。它是有限的非专家查看，不是盲法血液学评审；没有可靠的生成图语义分割结果，所以不能声称其他形态属性均被稳定保持。
 
-- C1：`/projects/keyi005ssd/WBCDiffusion-v2-runs/expC1-short/1805434/run/`
-- C2：`/projects/keyi005ssd/WBCDiffusion-v2-runs/expC2-visual-definition/1805435/run/`
-- C1 log：`/projects/keyi005ssd/WBCDiffusion-v2-runs/logs/wbc-expC1-short-1805434.out` 和 `.err`
-- C2 log：`/projects/keyi005ssd/WBCDiffusion-v2-runs/logs/wbc-expC2-visual-1805435.out` 和 `.err`
+运行作业：训练 C1 `1805434`、C2 `1805435`；生成 C1 `1808620`、C2 `1808621`；空泡评价器 `1808965`；最终评价 `1808986`。首个评价器 job `1808622` 因 Unix socket 临时路径过长、在训练开始前停止；将评价任务 TMPDIR 改到节点本地短路径后重跑成功。最终报告 JSON 位于 `/projects/keyi005ssd/WBCDiffusion-v2-runs/expC-final-evaluation/1808986/run/expC_final_evaluation.json`。
 
 ## 当前整体结论和边界
 
 - A：对 Eosinophil 的**类别生成**结果强；细胞结构与医学合理性仍没有充分证据。
 - B：类别保持强，但 `small` 条件控制差；说明类内细粒度属性不能因类别识别准确就视为已控制。
-- C：用全五类数据、真实 per-image Vacuoles 标签和两套措辞做更系统的属性控制对照。目前只有训练已启动，结果还没有产生。只有等训练、生成和独立评价全部完成后，才可判断 C1/C2 哪个控制更好；提示词目标本身也不能当作模型已经实现目标。
+- C：四组生成图和计算评价均完成。两种措辞都有明显 YES/NO 区分；C1 简短措辞的 `ΔP` 较高（0.8218 对 0.7678），视觉定义词并未提高净分离度。C2 的 YES 组稍高、NO 误报更多。生成图类别与 Monocyte 高度一致，但属性分类器在真实 test 上准确率为 86.97%，仍有误差；有限视觉检查看到部分 NO 图出现空泡样结构。没有专家盲评和可靠生成图分割，因此生物学合理性与非目标形态稳定性仍未被完全验证。
 
 ## 相关记录
 

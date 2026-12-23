@@ -1,6 +1,6 @@
 # Experiment C2：视觉定义 Vacuoles 提示（全五类训练）
 
-**当前状态：训练进行中，尚无生成图和最终结果。** 最近一次记录：2026-12-21 UTC；Slurm job `1805435`，运行在 `gpu-a6000-1`。  
+**状态：训练、生成、计算评价与抽样视觉检查已完成；专家盲评未完成。** 更新：2026-12-23 UTC。
 总方案与 A/B 背景：[A/B/C 流程复盘](experiment-retrospective-A-B-C.md)；并发预检：[C 并行准备报告](../data/experiment-c-parallel-preflight-report-2026-12-21.md)。
 
 ## 1. C2 在回答什么
@@ -26,16 +26,32 @@ C2 共用 C runner，但其 prompt manifest 是独立文件，训练映射从 C2
 
 准备阶段处理了 YAML yes/no 被解释为布尔值的问题，为标签加引号后重新构建清单。也修正了训练入口测试集引用和缓存/输出目录隔离问题。当前启动日志有配置字段使用默认值、CLIP 模型配置类型提示，但训练成功进入迭代，没有看到因此终止的错误；要等最终退出码、checkpoint 与验证记录再确认是否完整成功。
 
-## 4. 当前运行事实（还不是结果）
+## 4. 实际训练结果
 
-- Job：`1805435`；状态：RUNNING；申请 1 张 A6000、4 CPU、22 GB、最长 2 天。
-- 已通过数据与配置装载：train 6,158、validation 1,028；五类样本数正确；metadata 记录 test 未读取、fresh LoRA、没有加载 A/B checkpoint。
-- 2026-12-21 UTC 最新日志约到 **2,164 / 61,580 steps（约 3.5%）**。当前 train loss 是逐 batch 噪声目标，不能当作最终模型质量或 vacuole 控制指标。
-- 日志：`/projects/keyi005ssd/WBCDiffusion-v2-runs/logs/wbc-expC2-visual-1805435.out` 与 `.err`。
-- 输出：`/projects/keyi005ssd/WBCDiffusion-v2-runs/expC2-visual-definition/1805435/run/`。
+- Job `1805435` 在 A6000 完成，退出码 0，耗时约 4 小时 46 分。
+- 使用 6,158 张 train、1,028 张 validation，完成 10 epochs / 61,580 updates；test 未读入。LoRA 从 SD2.1 基础模型独立初始化，没有加载 A/B adapter。
+- 最终选 epoch 10 / step 61,580；全 validation 固定噪声平均去噪损失 **0.119151084**。这只是 checkpoint 选择指标。
+- 最终 checkpoint：`/projects/keyi005ssd/WBCDiffusion-v2-runs/expC2-visual-definition/1805435/run/cytodiff_output/matek/shot6158_seed0_tpl1/lr0.0001_epoch10/dataset-wise/checkpoint-61580/`。
 
-## 5. 预定评价与尚缺内容
+## 5. 生成与计算评价
 
-训练后由完整 validation 选择 checkpoint，再生成 C2 YES/NO 图。评价器应在真实 Monocyte train 上训练、validation 上选择模型和阈值、test 上报告独立性能；生成图汇报 P(YES|prompt YES)、P(YES|prompt NO) 和两者差值 ΔP。将 C2 ΔP 与 C1 同口径比较；另报告五类分类结果、固定口径 FID/KID、same-seed 配对图、低置信度图和结构盲评。独立分类器不等同于专家结论；FID/KID 也不直接评价空泡位置或生物学合理性。
+- Job `1808621` 成功生成 C2-YES 和 C2-NO 各 926 张；两组共用 seeds 2026–2951、512×512、25 steps、guidance 7.5。
+- 独立五类分类器把 C2-YES 的 926/926 张判为 Monocyte；C2-NO 中 922/926 判 Monocyte，4 张判为 Lymphocyte。
+- Vacuoles 分类器选 epoch 13，validation balanced accuracy 93.24%、macro-F1 92.41%，阈值 0.43。真实 MO test accuracy **86.97%**、macro-F1 **86.91%**、balanced accuracy **87.06%**（NO 208/242、YES 179/203 判对；混淆矩阵 `[[208,34],[24,179]]`）。评价器不是专家真值。
+- C2-YES 中预测 YES **100.00%**（926/926）；C2-NO 中预测 YES **23.22%**（215/926）；`ΔP = 0.7678`。相同 seed 配对的平均 YES 概率差 **0.7579**，预测类别切换率 **76.78%**。
+- FID/KID 对照同一 445 张真实 Monocyte test（Inception-v3 2,048 维；KID subset 400、50 subsets）：C2-YES **91.95 / 0.11265 ± 0.00199**；C2-NO **79.45 / 0.09369 ± 0.00193**。这是与 YES/NO 混合 test 分布的辅助比较，不直接衡量空泡是否正确。
 
-目前没有 C2 checkpoint 选择结果、生成图、属性分类结果或图像质量指标。详细结果要在训练完成及后续评价完成后追加，不能从当前进度推断视觉定义有效。
+## 6. 抽样视觉检查
+
+对每个条件抽查 4 张固定随机样本和 4 张评价器低置信度样本，共 16 张 C2 图。YES 组多数可见胞质中的圆形浅色空泡；NO 组整体空泡较少，但存在一些空泡样结构和分类器误报。抽查图整体呈单个 Monocyte 样细胞，有细胞核形状和染色纹理变化，也可见个别小的游离紫色结构。该抽查规模有限，不是专家盲评。
+
+VS Code 本地抽查页：`artifacts/expC/generated-images/visual-review/C2-YES-visual-check.png`、`C2-NO-visual-check.png`。
+
+## 7. 问题处理与结论边界
+
+- YAML 的 yes/no 解析、五类 loader 适配、测试集隔离和并行缓存目录问题均在正式运行前修正。
+- 首次空泡评价器作业因临时目录过长在训练前停止；改用节点本地短 TMPDIR 后重跑成功。C2 生成与最终评价均正常完成。
+- 与 C1 相比，视觉定义让 C2 的 YES 组预测 YES 略高（100% 对 99.57%），但 C2 的 NO 组误报也更高（23.22% 对 17.39%），所以总的 YES/NO 分离度较低。
+- FID/KID 并非显微图像专用指标；没有专家盲评，也没有可靠的生成图分割真值。结果不能证明详细提示更逼真或在生物学上更正确。
+
+生成目录：`/projects/keyi005ssd/WBCDiffusion-v2-runs/expC2-generation/1808621/c2/`。最终评价 JSON：`/projects/keyi005ssd/WBCDiffusion-v2-runs/expC-final-evaluation/1808986/run/expC_final_evaluation.json`。
