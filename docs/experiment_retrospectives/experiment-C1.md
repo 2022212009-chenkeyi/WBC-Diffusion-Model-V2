@@ -43,7 +43,7 @@ Monocyte Vacuoles 分布：train YES 388 / NO 440；validation 62 / 84；test 20
 - Job `1808620` 成功生成 C1-YES 和 C1-NO 各 926 张；两组共用 seeds 2026–2951、512×512、25 steps、guidance 7.5。未读取测试集。
 - 独立五类分类器把 C1-YES 的 926/926 张判为 Monocyte；C1-NO 中 922/926 判 Monocyte，4 张判为 Lymphocyte。
 - 独立 Vacuoles ResNet18 只用真实 MO train 828 张训练、validation 146 张选 epoch/阈值。选 epoch 13，validation balanced accuracy 93.24%、macro-F1 92.41%，阈值 0.43。真实 MO test 445 张（NO 242、YES 203）上 accuracy **86.97%**、macro-F1 **86.91%**、balanced accuracy **87.06%**。混淆矩阵（行是真实 NO/YES，列是预测 NO/YES）：`[[208,34],[24,179]]`。分类器仍会误判，生成图的概率不能当作专家真值。
-- 按该分类器，C1-YES 中预测 YES **99.57%**（921/926）；C1-NO 中预测 YES **17.39%**（161/926）；`ΔP = 0.8218`。相同 seed 配对的平均 YES 概率差 **0.7850**，预测类别切换率 **82.18%**。
+- 按该分类器，C1-YES 中预测 YES **99.57%**（922/926）；C1-NO 中预测 YES **17.39%**（161/926）；`ΔP = 0.8218`。相同 seed 配对的平均 YES 概率差 **0.7850**，预测类别切换率 **82.18%**。
 - FID/KID 对照同一 445 张真实 Monocyte test（Inception-v3 2,048 维；KID subset 400、50 subsets）：C1-YES **89.60 / 0.10925 ± 0.00181**；C1-NO **86.58 / 0.10731 ± 0.00215**。这些是对混合 YES/NO test 分布的辅助比较，不是生物学真实性分数。
 
 ## 6. 抽样视觉检查
